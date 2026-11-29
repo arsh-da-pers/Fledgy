@@ -3,6 +3,71 @@ import type { Post } from "@/lib/blog";
 // Add new posts to the top of this array. Each post needs a unique `slug`.
 export const posts: Post[] = [
   {
+    slug: "how-to-negotiate-a-raise",
+    title: "How to Negotiate a Raise (Without Threatening to Quit)",
+    description:
+      "A practical guide to negotiating a raise — researching your market rate, timing the ask, building a case, and what to say when the first answer is no.",
+    date: "2026-11-29",
+    excerpt:
+      "Asking for a raise badly is worse than not asking at all. Here's how to research your number, time the conversation, and actually get a yes.",
+    tags: ["salary negotiation", "career growth", "working professionals"],
+    body: [
+      {
+        type: "p",
+        text: "Most people either avoid asking for a raise entirely, or ask in a way that's easy to say no to: vague, poorly timed, and backed by feelings rather than numbers. A raise conversation is a negotiation, not a request for a favour, and it goes differently once you treat it that way. Here's how to prepare for one properly and actually improve your odds of a yes.",
+      },
+      { type: "h2", text: "Know your number before you walk in" },
+      {
+        type: "p",
+        text: "\"I'd like a raise\" is not a negotiating position — it's an opinion. Before you say anything to your manager, find out what your role is actually worth. Check salary benchmarking sites (Glassdoor, Levels.fyi, Payscale, or a sector-specific survey), talk to recruiters who work in your field, and if you can, compare notes with peers at similar companies. You're looking for a realistic range, not a single ambitious figure — then decide on a target number inside that range and a minimum you'd actually accept. Walking in with a specific, defensible number changes the entire tone of the conversation; it signals you've done the work, not just worked up the nerve.",
+      },
+      { type: "h2", text: "Time it so the answer is more likely to be yes" },
+      {
+        type: "p",
+        text: "The same request lands completely differently depending on when you make it. A few timing rules that actually matter:",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Ask after a tangible win**, not out of the blue — right after closing a big project, hitting a target, or taking on extra scope, while the impact is fresh.",
+          "**Avoid the obvious bad windows** — right after layoffs, during a hiring freeze, or when the company has just missed a public target. Timing doesn't need to be perfect, but it shouldn't be tone-deaf.",
+          "**Don't wait only for the annual review.** By the time formal review conversations happen, budgets are often already set. Raise it a few weeks ahead so your manager has time to make a case upward on your behalf.",
+          "**Give it room**, not a drive-by. Ask for a dedicated conversation (\"Can we grab 20 minutes to talk about my compensation?\") rather than squeezing it into the end of an unrelated meeting.",
+        ],
+      },
+      { type: "h2", text: "Build a one-page case, not a list of complaints" },
+      {
+        type: "p",
+        text: "Your manager usually has to justify your raise to someone else — finance, their own boss, a budget committee. Make that easy for them. Put together a short, specific summary of impact: outcomes with numbers where possible (revenue influenced, time saved, costs cut, team or scope grown), not just a list of tasks completed. Include market data you found in your research, and if it's relevant, a comparable offer or market rate for your role. Leave personal financial pressure, rent increases, or life events out of the pitch — they're understandable, but they don't move a business decision, and they shift the conversation away from the one argument that actually works: you are worth more than you currently cost.",
+      },
+      { type: "h2", text: "What to actually say" },
+      {
+        type: "p",
+        text: "Keep the ask direct and unapologetic. A structure that works well in practice: open by stating you'd like to discuss your compensation, walk through two or three concrete pieces of evidence of your impact, state your researched number, and then stop talking and let your manager respond. Resist the urge to soften the number before they've even reacted — undercutting yourself in the same breath as the ask is one of the most common ways people talk themselves down before the conversation even starts.",
+      },
+      { type: "h2", text: "Handling pushback without folding immediately" },
+      {
+        type: "ul",
+        items: [
+          "**\"We don't have the budget right now\"** — ask what would need to be true for budget to open up, and set a concrete date to revisit, rather than letting it drift indefinitely.",
+          "**A lowball counter-offer** — it's fine to say the number is lower than you were expecting given your research, and ask what's driving the gap.",
+          "**\"Let me think about it\"** — ask for a specific date you'll hear back by, in writing if possible, so it doesn't quietly disappear.",
+          "**Never threaten to quit** unless you genuinely mean it and have another offer in hand — an empty threat damages trust far more than it gains leverage.",
+        ],
+      },
+      { type: "h2", text: "If the answer is no" },
+      {
+        type: "p",
+        text: "A flat no with no explanation is a real signal worth paying attention to. But a \"not now\" with a reason is workable — get specific about what would change the answer, and when. If the gap is scope or performance, close it and come back with evidence. If the gap is simply that you're already paid at or above market and the company won't move past that, that's useful information too: it tells you whether the next raise you get here will be meaningfully bigger than cost-of-living, or whether the real move is testing your market value with an external offer.",
+      },
+      { type: "h2", text: "Keep your options real, not just theoretical" },
+      {
+        type: "p",
+        text: "The strongest negotiating position is having somewhere else to go, even if you never intend to leave — it's hard to ask confidently for your market rate if you've never actually checked what the market would pay you. If you're weighing whether to push harder internally or test the market, Fledgy's [career quiz](/careers) can help you think through which direction actually fits your skills and goals. And if testing the market becomes the real plan, make sure your [CV](/cv) reflects the impact you've been having, not just your job title — Fledgy's free CV scorer can tell you honestly whether it does.",
+      },
+    ],
+  },
+  {
     slug: "how-to-write-a-cover-letter-for-jobs-abroad",
     title: "How to Write a Cover Letter for Jobs Abroad",
     description:
