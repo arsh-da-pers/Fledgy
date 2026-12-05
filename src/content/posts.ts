@@ -3,6 +3,68 @@ import type { Post } from "@/lib/blog";
 // Add new posts to the top of this array. Each post needs a unique `slug`.
 export const posts: Post[] = [
   {
+    slug: "individual-contributor-to-manager-transition",
+    title: "Individual Contributor to Manager: How to Make the Jump Without Losing What Made You Good",
+    description:
+      "How to transition from individual contributor to manager — what actually changes, a 90-day plan, and the mistakes that sink most first-time managers.",
+    date: "2026-12-05",
+    excerpt:
+      "The skills that got you promoted into management aren't the skills the job actually needs. Here's what changes, what to do in your first 90 days, and where most new managers go wrong.",
+    tags: ["career growth", "management", "working professionals", "promotion"],
+    body: [
+      {
+        type: "p",
+        text: "Most people get promoted into management because they were excellent at the job itself — the best engineer, the top seller, the analyst everyone went to with hard questions. Then the role changes underneath them, and the thing that made them good at their old job stops being the thing the new one actually rewards. Nobody tells you this clearly before it happens, which is why so many first-time managers spend their first year quietly flailing while looking, from the outside, like everything's fine. Here's what actually changes, and how to handle it on purpose instead of by accident.",
+      },
+      { type: "h2", text: "Your job is no longer to be the best doer in the room" },
+      {
+        type: "p",
+        text: "This is the hardest adjustment, and almost nobody makes it cleanly. As an individual contributor, your value was direct: you wrote the code, closed the deal, solved the problem. As a manager, your value is now indirect — it runs through other people's work, not your own. If you're still measuring your week by what you personally produced, you'll keep gravitating back toward the tasks that feel comfortable and urgent, while the actual job — developing people, setting direction, removing blockers — quietly doesn't happen. The uncomfortable truth is that a good month as a manager can look, from your own desk, like you did almost nothing.",
+      },
+      { type: "h2", text: "What the job actually is now" },
+      {
+        type: "p",
+        text: "Strip away the title and a manager's job is three things: deciding what the team should work on and why, making sure each person on it has what they need to do it well, and giving honest, specific feedback often enough that no one is surprised at review time. Everything else — meetings, reports, process — exists to serve those three things, and it's worth checking regularly whether it still does.",
+      },
+      { type: "h2", text: "Your first 90 days: what to actually do" },
+      {
+        type: "p",
+        text: "The instinct in a new role is to prove yourself fast. Resist it. The highest-leverage thing a new manager can do early on is listen before changing anything.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Have a real one-on-one with every person on your team in week one or two.** Ask what's working, what's frustrating, and what they'd change if they could — then actually write the answers down.",
+          "**Learn how each person likes to be managed**, not how you like to be managed. Some want detailed feedback weekly; others want to be left alone until something's wrong. Guessing wrong here costs you trust early.",
+          "**Find the one or two things that are quietly broken** — a process everyone resents, a decision nobody owns — and fix just one of them visibly. It builds more credibility than a dozen small, invisible improvements.",
+          "**Set a cadence for feedback before you need to give hard feedback.** If the first real one-on-one someone gets from you is a correction, you've already lost some goodwill you didn't need to lose.",
+          "**Say out loud that you're new to this and learning the role.** It sounds like a risk; it almost always builds trust instead, because everyone already knows anyway.",
+        ],
+      },
+      { type: "h2", text: "The mistakes that sink most first-time managers" },
+      {
+        type: "ul",
+        items: [
+          "**Doing the work yourself instead of delegating it**, because it's faster and more comfortable than coaching someone else through it — and then wondering why the team never grows.",
+          "**Avoiding hard conversations** about performance or behaviour, letting a small problem sit until it's a big one everyone on the team has already noticed.",
+          "**Treating every person the same way**, instead of adjusting your approach to what each one actually needs to do their best work.",
+          "**Confusing being liked with being respected.** A team that trusts you to be fair and honest will forgive a lot more than a team you're only trying to keep happy.",
+          "**Going quiet upward.** New managers often stop flagging problems to their own boss, worried it looks like they can't handle the role — which usually makes a recoverable problem look like a surprise later.",
+        ],
+      },
+      { type: "h2", text: "Skills nobody tells you you'll need" },
+      {
+        type: "p",
+        text: "Management draws on a different toolkit than the one that got you promoted, and most of it isn't taught anywhere — it's learned badly, in public, unless you go looking for it on purpose. Giving feedback that's specific without being harsh. Running a meeting that ends with a decision instead of just a discussion. Saying no to a request from above without it landing on your team as a surprise. None of these come from being good at your old job, and all of them improve fast with deliberate practice rather than time alone.",
+      },
+      { type: "h2", text: "If you're not sure management is actually for you" },
+      {
+        type: "p",
+        text: "It's worth being honest with yourself early: management is a different job, not a reward for being good at your old one, and plenty of excellent individual contributors try it, dislike it, and move back — which is a perfectly good outcome, not a failure. If you're weighing whether to take the step up at all, or whether a senior individual-contributor track would actually suit you better, Fledgy's [free career quiz](/careers) can help map your strengths against both paths before you commit to one. And once you've made the move, make sure your [CV](/cv) actually reflects the scope you're now responsible for — team size, outcomes you drove through others, decisions you owned — rather than quietly describing the job you had before.",
+      },
+    ],
+  },
+  {
     slug: "how-to-write-a-cover-letter-for-jobs-abroad",
     title: "How to Write a Cover Letter for Jobs Abroad",
     description:
