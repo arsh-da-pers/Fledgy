@@ -12,7 +12,7 @@ export default function JourneyQuiz({ type }: { type: JourneyType }) {
     // Handed to /journey/dna for this tab only. The server already holds the
     // scores (fledgy:quiz:<email>), so nothing here is trusted for saving.
     try {
-      window.sessionStorage.setItem(
+      window.localStorage.setItem(
         JOURNEY_RESULT_KEY,
         JSON.stringify({ type, email, result, at: Date.now() })
       );

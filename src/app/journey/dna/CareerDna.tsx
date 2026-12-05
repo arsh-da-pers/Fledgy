@@ -60,7 +60,7 @@ export default function CareerDna() {
 
     let fresh: { type: JourneyType; email: string; result: Dna } | null = null;
     try {
-      const raw = window.sessionStorage.getItem(JOURNEY_RESULT_KEY);
+      const raw = window.localStorage.getItem(JOURNEY_RESULT_KEY);
       const parsed = raw ? JSON.parse(raw) : null;
       if (parsed && isJourneyType(parsed.type) && parsed.email && parsed.result?.traits) {
         fresh = parsed;
@@ -179,6 +179,11 @@ export default function CareerDna() {
 
   async function signOut() {
     await fetch("/api/journey/signout", { method: "POST" }).catch(() => {});
+    try {
+      window.localStorage.removeItem(JOURNEY_RESULT_KEY);
+    } catch {
+      // ignore
+    }
     window.location.href = "/journey";
   }
 
@@ -197,7 +202,7 @@ export default function CareerDna() {
         <p className="mt-3 text-ink-muted">
           {mode.kind === "empty" && mode.signedIn
             ? "You're signed in, but you haven't saved a Journey yet."
-            : "Nothing here yet. Take the quiz to get your Career DNA, or sign in if you've saved one before."}
+            : "Nothing here yet. Take the quiz to get your Career DNA. Already took it, or saved a Journey before? Sign in with the same email and we'll bring your results back."}
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
           <Link

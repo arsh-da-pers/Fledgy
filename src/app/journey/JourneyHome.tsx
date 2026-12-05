@@ -57,16 +57,16 @@ export default function JourneyHome() {
         <Mark size={44} opacity={0.9} />
         <h1 className="mt-4 text-3xl font-semibold text-ink">Pick up where you left off</h1>
         <p className="mt-2 text-ink-muted">
-          Enter the email you saved your Journey with. We&apos;ll send a
-          one-time sign-in link. No password.
+          Enter the email you took the quiz or saved your Journey with.
+          We&apos;ll send a one-time sign-in link. No password.
         </p>
 
         {checking ? (
           <p className="mt-8 text-sm text-ink-muted">Checking…</p>
         ) : sent ? (
           <p className="mt-8 rounded-lg bg-brand-teal-tint px-4 py-3 text-sm text-brand-teal">
-            <b>Check your inbox.</b> If {email} has a saved Journey, a sign-in
-            link is on its way. It works once and expires in 30 minutes.
+            <b>Check your inbox.</b> If {email} has quiz results or a saved
+            Journey, a sign-in link is on its way. It works once and expires in 30 minutes.
           </p>
         ) : (
           <form onSubmit={requestLink} className="mt-8 space-y-3">

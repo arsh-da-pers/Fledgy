@@ -75,11 +75,18 @@ export function isJourneyType(v: unknown): v is JourneyType {
   return typeof v === "string" && JOURNEY_TYPES.some((t) => t.id === v);
 }
 
+/** The situation to assume when only the quiz audience is known (e.g. someone
+ *  who took the quiz but never saved a Journey, then signs in). */
+export function defaultTypeFor(audience: Audience): JourneyType {
+  return audience === "advancer" ? "jobseeker" : audience === "switcher" ? "switcher" : "student";
+}
+
 export function journeyTypeInfo(id: JourneyType): JourneyTypeInfo {
   return JOURNEY_TYPES.find((t) => t.id === id) ?? JOURNEY_TYPES[0];
 }
 
-/** sessionStorage key: the quiz hands its result to /journey/dna in this tab. */
+/** localStorage key: the quiz hands its result to /journey/dna, and it stays
+ *  on this device so closing the tab doesn't lose it. Cleared on sign-in/out. */
 export const JOURNEY_RESULT_KEY = "fledgy_journey_result";
 
 /** At most three directions, on purpose: a Flight Plan needs a target. */

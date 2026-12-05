@@ -3,7 +3,7 @@
 
 import { NextRequest, NextResponse } from "next/server";
 import { isValidEmail } from "@/lib/usage";
-import { claimMailSlot, createMagicToken, getProfile } from "@/lib/journey";
+import { claimMailSlot, createMagicToken, getProfile, getQuizSnapshot } from "@/lib/journey";
 import { sendJourneyLink } from "@/lib/journeyMail";
 
 export const runtime = "nodejs";
@@ -16,8 +16,10 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Please enter a valid email." }, { status: 400 });
     }
 
-    // Mail only addresses that have a Journey, and at most once per cooldown.
-    if ((await getProfile(email)) && (await claimMailSlot(email))) {
+    // Mail only addresses that have a Journey or recent quiz results (which
+    // the link turns into a Journey), and at most once per cooldown.
+    const known = (await getProfile(email)) || (await getQuizSnapshot(email));
+    if (known && (await claimMailSlot(email))) {
       const t = await createMagicToken(email);
       const link = `${req.nextUrl.origin}/journey/verify?t=${encodeURIComponent(t)}`;
       await sendJourneyLink(email, link, "signin");

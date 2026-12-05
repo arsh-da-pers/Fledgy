@@ -22,7 +22,7 @@ import { randomBytes } from "crypto";
 import { kv } from "@vercel/kv";
 import { normaliseEmail } from "@/lib/usage";
 import type { Trait } from "@/lib/personalityItems";
-import type { Audience, Career, Direction, JourneyType } from "@/lib/journeyShared";
+import { defaultTypeFor, type Audience, type Career, type Direction, type JourneyType } from "@/lib/journeyShared";
 
 export type Aptitude = { overall: number; byCategory: Record<string, number> };
 
@@ -200,6 +200,14 @@ export async function redeemMagicToken(
     const existing = await getProfile(email);
     await saveProfile({ ...draft, createdAt: existing?.createdAt ?? draft.createdAt });
     await kv.del(draftKey(email));
+  } else if (!(await getProfile(email))) {
+    // Took the quiz, never saved (closed the tab, missed the button). The
+    // link proves the inbox, so start their Journey from the quiz snapshot
+    // with no directions yet; they choose those once signed in.
+    const snap = await getQuizSnapshot(email);
+    if (snap) {
+      await saveProfile(buildProfile(email, defaultTypeFor(snap.audience), snap, [], null));
+    }
   }
 
   const sessionId = token();

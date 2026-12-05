@@ -23,7 +23,7 @@ export default function VerifyLink({ token }: { token: string }) {
       if (!res.ok) throw new Error(data.error || "Something went wrong.");
       try {
         // The saved profile is now the source of truth, not this tab's copy.
-        window.sessionStorage.removeItem("fledgy_journey_result");
+        window.localStorage.removeItem("fledgy_journey_result");
       } catch {
         // ignore
       }
