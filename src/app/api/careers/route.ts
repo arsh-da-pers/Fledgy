@@ -8,6 +8,7 @@ import { scorePersonality, TRAIT_LABELS, type Trait } from "@/lib/personalityIte
 import { scoreAptitude } from "@/lib/aptitudeQuestions";
 import { hasProduct, saveReport } from "@/lib/entitlements";
 import { PAYWALLS_ENABLED } from "@/lib/products";
+import { saveQuizSnapshot } from "@/lib/journey";
 
 export const runtime = "nodejs";
 
@@ -212,6 +213,31 @@ The careers array must have 5 or 6 items, ORDERED BEST-FIT FIRST: careers[0] is 
     const nextSteps = Array.isArray(parsed?.next_steps) ? parsed.next_steps : [];
 
     await saveReport(email, { careers, next_steps: nextSteps });
+
+    // Keep this run's scores. They used to be discarded after one render; the
+    // Journey reads them back to build a profile, without a second model call.
+    // Best-effort: it never throws, and nothing in this response changes.
+    await saveQuizSnapshot(email, {
+      audience: isAdvancer ? "advancer" : isSwitcher ? "switcher" : "student",
+      context: Object.fromEntries(
+        Object.entries({
+          curriculum,
+          subjects: subjectList,
+          currentField,
+          yearsExperience,
+          switchReason,
+          growthGoal,
+        })
+          .filter(([, v]) => typeof v === "string" && v.trim() !== "")
+          .map(([k, v]) => [k, String(v).slice(0, 300)])
+      ),
+      traits,
+      aptitude,
+      archetype: parsed?.archetype ?? null,
+      summary: typeof parsed?.summary === "string" ? parsed.summary : "",
+      careers,
+      takenAt: new Date().toISOString(),
+    });
 
     // The free tier is a taste, never the whole thing: the scores, the career
     // type, the profile read, and ONE matched career — deliberately the

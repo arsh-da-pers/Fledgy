@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/essay",
     "/cv",
     "/careers",
+    "/journey/start",
     "/mentors",
     "/personal-statement-checker",
     "/cv-checker",
