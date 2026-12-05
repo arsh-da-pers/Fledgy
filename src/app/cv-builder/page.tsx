@@ -277,7 +277,7 @@ export default function CvBuilderPage() {
           )}
         </form>
 
-        {loading && <AnalysisLoader tool="cv" context={country} />}
+        {loading && <AnalysisLoader tool="cv_build" context={country} />}
 
         {error && paywall && (
           <div className="mt-6">

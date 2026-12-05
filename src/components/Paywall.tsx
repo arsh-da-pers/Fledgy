@@ -181,7 +181,9 @@ export default function Paywall({
 
         <p className="relative mt-3 text-xs leading-relaxed text-ink-faint">
           Secure payment through Stripe · pay once, no subscription
-          {p.iterations > 0 ? ` · ${p.iterations} rewrites included` : ""}
+          {p.iterations > 0
+            ? ` · ${p.iterations} ${p.id === "cv_build" ? "rebuilds" : "rewrites"} included`
+            : ""}
         </p>
       </div>
     </div>
