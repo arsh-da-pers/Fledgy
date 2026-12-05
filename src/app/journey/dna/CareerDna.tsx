@@ -482,6 +482,12 @@ export default function CareerDna() {
           Now score my CV →
         </Link>
         <Link
+          href="/cv-builder"
+          className="rounded-lg border border-brand-teal px-4 py-3 text-center text-sm font-semibold text-brand-teal hover:bg-brand-teal-tint sm:col-span-2 sm:order-first"
+        >
+          No CV yet? Build my first one →
+        </Link>
+        <Link
           href="/essay"
           className="rounded-lg border border-brand-orange-tint px-4 py-3 text-center text-sm font-semibold text-brand-orange hover:bg-brand-orange-tint"
         >

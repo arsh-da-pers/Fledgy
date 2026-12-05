@@ -11,6 +11,8 @@ import { CV_ITERATIONS } from "@/lib/products";
 import { printCv, estimatePages } from "@/lib/cvPdf";
 import { fireReferral } from "@/lib/referClient";
 import { uploadAndExtractText } from "@/lib/uploadAndExtract";
+import { HANDOFF_KEY } from "@/lib/cvBuilderQuestions";
+import Link from "next/link";
 import { track } from "@vercel/analytics";
 
 type Result = {
@@ -51,6 +53,21 @@ export default function CvPage() {
   useEffect(() => {
     const saved = window.localStorage.getItem("fledgy_email");
     if (saved) setEmail(saved);
+    // A CV just built in /cv-builder arrives here pre-filled, read once and
+    // removed, so a normal visit to /cv is untouched.
+    try {
+      const handoff = window.sessionStorage.getItem(HANDOFF_KEY);
+      if (handoff) {
+        window.sessionStorage.removeItem(HANDOFF_KEY);
+        const h = JSON.parse(handoff);
+        if (typeof h.cv === "string") setCv(h.cv);
+        if (typeof h.country === "string") setCountry(h.country);
+        if (typeof h.field === "string") setField(h.field);
+        if (typeof h.cv === "string") setUploadedName("your new CV from the builder");
+      }
+    } catch {
+      /* nothing to prefill */
+    }
   }, []);
 
   // Ask what this email owns, so a buyer returning from Stripe (or on another
@@ -205,6 +222,14 @@ export default function CvPage() {
           {entitled
             ? "Tell us where you're applying. You'll get the full report for that country, and a CV written for it."
             : "Tell us where you're applying. We score for that country's hiring culture, not just generic ATS keywords."}
+        </p>
+        <p className="mt-3 rounded-lg border border-brand-teal-tint bg-white px-4 py-2.5 text-sm text-ink-muted">
+          No CV yet?{" "}
+          <Link href="/cv-builder" className="font-semibold text-brand-teal underline">
+            Build one
+          </Link>{" "}
+          — answer a few questions and we&apos;ll draft your first CV for your
+          target country.
         </p>
 
         <form onSubmit={handleSubmit} className="mt-8 space-y-4">

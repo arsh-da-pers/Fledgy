@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/essay",
     "/cv",
+    "/cv-builder",
     "/careers",
     "/journey/start",
     "/mentors",

@@ -22,6 +22,8 @@ type FeedbackEvent = {
     | "essay_rewrite"
     | "essay_rewrite_exhausted"
     | "careers"
+    | "cv_build"
+    | "cv_build_exhausted"
     | "waitlist";
   score?: number;
   verdict?: string;
