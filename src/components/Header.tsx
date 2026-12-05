@@ -6,8 +6,9 @@ import Link from "next/link";
 import Logo from "./Logo";
 import Mark from "./Mark";
 
-const navLinks = [
+const navLinks: { href: string; label: string; match?: string }[] = [
   { href: "/", label: "Home" },
+  { href: "/journey/start", label: "My Journey", match: "/journey" },
   { href: "/careers", label: "Career Quiz" },
   { href: "/essay", label: "Score my essay" },
   { href: "/cv", label: "Score my CV" },
@@ -47,7 +48,7 @@ export default function Header() {
         {/* Desktop nav */}
         <nav className="hidden items-center gap-5 text-sm font-medium text-ink-muted sm:flex">
           {navLinks.map((l) => {
-            const active = pathname === l.href;
+            const active = l.match ? pathname.startsWith(l.match) : pathname === l.href;
             return (
               <Link
                 key={l.href}
@@ -97,7 +98,7 @@ export default function Header() {
       {open && (
         <nav className="flex flex-col gap-0.5 bg-white px-3 pb-4 pt-2 text-base font-medium text-ink-muted shadow-lg sm:hidden">
           {navLinks.map((l) => {
-            const active = pathname === l.href;
+            const active = l.match ? pathname.startsWith(l.match) : pathname === l.href;
             return (
               <Link
                 key={l.href}
