@@ -38,7 +38,7 @@ const BODY = "#54473F";
 const FONT =
   "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 
-function esc(s: string): string {
+export function esc(s: string): string {
   return s
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
@@ -46,7 +46,7 @@ function esc(s: string): string {
     .replace(/"/g, "&quot;");
 }
 
-function shell(heading: string, bodyHtml: string, footerHtml = ""): string {
+export function shell(heading: string, bodyHtml: string, footerHtml = ""): string {
   return `<div style="margin:0;padding:24px 0;background:${CREAM};font-family:${FONT};">
   <div style="max-width:520px;margin:0 auto;padding:0 20px;">
     <div style="padding-bottom:20px;">
@@ -69,7 +69,7 @@ function shell(heading: string, bodyHtml: string, footerHtml = ""): string {
 </div>`;
 }
 
-function p(text: string): string {
+export function p(text: string): string {
   return `<p style="margin:0 0 12px;font-size:15px;line-height:1.65;color:${BODY};">${text}</p>`;
 }
 
