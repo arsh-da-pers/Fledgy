@@ -11,6 +11,8 @@ const footerLinks = [
   { href: "/personal-statement-checker", label: "Personal statement checker" },
   { href: "/cv-checker", label: "CV checker" },
   { href: "/sop-checker", label: "SOP checker" },
+  { href: "/cv-maker-for-students", label: "CV maker for students" },
+  { href: "/career-test", label: "Free career test" },
 ];
 
 // Inline SVG rather than an icon package: this repo cannot add a dependency,

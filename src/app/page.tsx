@@ -153,6 +153,76 @@ export default function Home() {
           </Link>
         </div>
 
+        {/* The second door. Everything above is unchanged: someone who knows
+            what they need still goes straight to a tool, with no account and
+            no quiz in the way. This panel is for people who don't know yet,
+            and it is additive, never a gate on the tools. */}
+        <div className="mt-10 grid gap-4 sm:grid-cols-2">
+          <div className="flex flex-col rounded-2xl border border-line bg-white p-6 shadow-sm">
+            <h2 className="text-xl font-semibold text-ink">Know what you need?</h2>
+            <p className="mt-2 text-sm text-ink-muted">
+              Go straight to the tool above. No account, no quiz, no journey.
+              Same free score, same honest verdict.
+            </p>
+            <ul className="mt-4 space-y-2 text-sm">
+              <li>
+                <Link href="/cv" className="font-semibold text-brand-teal hover:underline">
+                  Score my CV →
+                </Link>
+              </li>
+              <li>
+                <Link href="/essay" className="font-semibold text-brand-teal hover:underline">
+                  Score my essay or SOP →
+                </Link>
+              </li>
+              <li>
+                <Link href="/careers" className="font-semibold text-brand-teal hover:underline">
+                  Take the career quiz →
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="flex flex-col rounded-2xl border border-brand-teal bg-gradient-to-b from-brand-teal-tint to-white p-6 shadow-sm">
+            <span className="inline-block w-fit rounded-full bg-white px-2.5 py-1 text-xs font-bold tracking-widest text-brand-teal">
+              NEW · FREE TO START
+            </span>
+            <h2 className="mt-3 text-xl font-semibold text-ink">
+              Not sure where you&apos;re going?
+            </h2>
+            <p className="mt-2 text-sm text-ink-muted">
+              Fledgy learns your situation once, then keeps it, so you can pick
+              up where you left off.
+            </p>
+            <ul className="mt-4 space-y-2 text-sm text-ink-muted">
+              <li className="flex gap-2">
+                <span className="font-bold text-brand-teal">→</span>
+                <span>Your Career DNA, from the quiz you&apos;d take anyway</span>
+              </li>
+              <li className="flex gap-2">
+                <span className="font-bold text-brand-teal">→</span>
+                <span>Save 1 to 3 directions worth exploring</span>
+              </li>
+              <li className="flex gap-2">
+                <span className="font-bold text-brand-teal">→</span>
+                <span>Come back any time with a one-tap email link, no password</span>
+              </li>
+            </ul>
+            <Link
+              href="/journey/start"
+              className="mt-5 inline-flex items-center justify-center rounded-xl bg-brand-teal px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-teal-dark"
+            >
+              Start my Journey →
+            </Link>
+            <Link
+              href="/journey"
+              className="mt-2 text-center text-xs text-ink-faint hover:text-brand-teal"
+            >
+              Already started? Sign in
+            </Link>
+          </div>
+        </div>
+
         {/* Mentors is the dearest thing on the site and the only one with a
             human on the other end, so it gets its own band rather than a
             fourth card in the grid of AI tools. Names stay hidden during the

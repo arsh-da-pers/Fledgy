@@ -24,7 +24,7 @@
 // TO CHANGE A PRICE: edit one *_CENTS constant. Display strings and the
 // bundle's saving line are derived from it, so nothing can disagree.
 
-export type ProductId = "essay" | "cv" | "careers" | "cv_careers";
+export type ProductId = "essay" | "cv" | "careers" | "cv_careers" | "cv_build";
 
 export type Product = {
   id: ProductId;
@@ -81,6 +81,10 @@ const ESSAY_CENTS = 500;
 const CAREERS_CENTS = 1800;
 const CV_CENTS = 500;
 const BUNDLE_CENTS = 2000;
+// The guided first-CV builder, for people with no CV to score yet. Same price
+// as the CV rewrite (the user's call, 2026-12-05): it is the same deliverable
+// — a typeset CV and rebuilds — reached from a blank page instead of a draft.
+const CV_BUILD_CENTS = 500;
 // A 1:1 mentor session. It isn't a Stripe product — payment is arranged when
 // the session is confirmed — but the price belongs here with the others so the
 // ladder can be read, and enforced, in one place.
@@ -109,7 +113,8 @@ const DEAREST_PRODUCT = Math.max(
   ESSAY_CENTS,
   CAREERS_CENTS,
   CV_CENTS,
-  BUNDLE_CENTS
+  BUNDLE_CENTS,
+  CV_BUILD_CENTS
 );
 if (MENTOR_CENTS <= DEAREST_PRODUCT) {
   throw new Error(
@@ -202,6 +207,28 @@ export const PRODUCTS: Record<ProductId, Product> = {
     freeTier: "",
     grants: ["cv", "careers"],
   },
+
+  cv_build: {
+    id: "cv_build",
+    name: "Fledgy CV Builder — Your First CV",
+    tagline: "Never made a CV? We'll build your first one with you",
+    description:
+      "A guided interview that draws out what you've actually done — projects, college roles, part-time work — and turns it into a complete CV for your target country, plus the steps that would make it stronger. Rebuild it up to 3 times.",
+    priceCents: CV_BUILD_CENTS,
+    priceDisplay: usd(CV_BUILD_CENTS),
+    includes: [
+      "Your complete CV, written from your answers and formatted for your target country",
+      "Download it as a polished, typeset PDF ready to send",
+      "Every step that would strengthen it, ranked by impact",
+      "Nothing invented: where a number would help, we mark the gap for you to fill",
+      "3 rebuilds, so you can add more as you go",
+    ],
+    iterations: 3,
+    returnTo: "/cv-builder",
+    freeTier:
+      "Your CV blueprint for your target country — length, section order and conventions — your opening profile, and two ways to strengthen it. Always free.",
+    grants: [],
+  },
 };
 
 /** Products a buyer actually receives from a purchase (a bundle fans out). */
@@ -222,3 +249,4 @@ export function isProductId(id: unknown): id is ProductId {
 /** Read directly by the CV page and its API route. */
 export const CV_ITERATIONS = PRODUCTS.cv.iterations;
 export const ESSAY_ITERATIONS = PRODUCTS.essay.iterations;
+export const CV_BUILD_ITERATIONS = PRODUCTS.cv_build.iterations;

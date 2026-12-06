@@ -8,11 +8,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/essay",
     "/cv",
+    "/cv-builder",
     "/careers",
+    "/journey/start",
     "/mentors",
     "/personal-statement-checker",
     "/cv-checker",
     "/sop-checker",
+    "/cv-maker-for-students",
+    "/career-test",
     "/blog",
   ].map(
     (route) => ({

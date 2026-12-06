@@ -17,7 +17,7 @@ import Mark from "@/components/Mark";
  * broken. Better to be visibly still working than to fake completion.
  */
 
-type Tool = "essay" | "cv";
+type Tool = "essay" | "cv" | "cv_build";
 
 const STEPS: Record<Tool, string[]> = {
   essay: [
@@ -35,6 +35,13 @@ const STEPS: Record<Tool, string[]> = {
     "Weighing length and focus for your stage",
     "Ranking every fix by what would move the needle",
   ],
+  cv_build: [
+    "Reading your answers end to end",
+    "Working out the format local recruiters expect",
+    "Finding the experience hiding in the ordinary things",
+    "Writing it in action-led lines, nothing invented",
+    "Ranking what would strengthen it most",
+  ],
 };
 
 const ACCENT: Record<Tool, { text: string; bg: string; tint: string }> = {
@@ -44,6 +51,11 @@ const ACCENT: Record<Tool, { text: string; bg: string; tint: string }> = {
     tint: "bg-brand-orange-tint",
   },
   cv: {
+    text: "text-brand-teal",
+    bg: "bg-brand-teal",
+    tint: "bg-brand-teal-tint",
+  },
+  cv_build: {
     text: "text-brand-teal",
     bg: "bg-brand-teal",
     tint: "bg-brand-teal-tint",
@@ -77,7 +89,9 @@ export default function AnalysisLoader({
   const label = (i: number) =>
     tool === "cv" && i === 1 && context
       ? `Checking it against ${context} hiring norms`
-      : steps[i];
+      : tool === "cv_build" && i === 1 && context
+        ? `Working out the format ${context} recruiters expect`
+        : steps[i];
 
   return (
     <div
@@ -87,7 +101,9 @@ export default function AnalysisLoader({
     >
       <div className="flex items-center justify-between">
         <p className="text-sm font-semibold text-ink">
-          Reading your {tool === "cv" ? "CV" : "essay"}…
+          {tool === "cv_build"
+            ? "Building your CV…"
+            : `Reading your ${tool === "cv" ? "CV" : "essay"}…`}
         </p>
         <Mark size={30} opacity={0.75} />
       </div>

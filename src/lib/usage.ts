@@ -31,7 +31,8 @@ export type MeteredTool =
   | "cv"
   | "careers"
   | "cv_generate"
-  | "essay_rewrite";
+  | "essay_rewrite"
+  | "cv_build";
 
 export type UsageCheck =
   | { allowed: true; count: number; remaining: number }
