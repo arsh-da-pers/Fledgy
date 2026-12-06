@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ToolLanding from "@/components/ToolLanding";
 import PageFaq from "@/components/PageFaq";
+import NextSteps from "@/components/NextSteps";
 
 export const metadata: Metadata = {
   title: "Free CV Checker — AI Review & Recruiter-Ready Rewrite",
@@ -50,6 +51,8 @@ export default function CvChecker() {
             },
           ]}
         />
+
+        <NextSteps from="cv-checker" steps={["cv-from-scratch", "journey"]} heading="Also on Fledgy" className="mt-14" />
 
         <PageFaq
           title="CV checker FAQ"

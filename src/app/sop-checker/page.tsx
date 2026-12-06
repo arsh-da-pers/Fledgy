@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ToolLanding from "@/components/ToolLanding";
 import PageFaq from "@/components/PageFaq";
+import NextSteps from "@/components/NextSteps";
 
 export const metadata: Metadata = {
   title: "Free SOP Review Online — Statement of Purpose Checker & Score",
@@ -50,6 +51,8 @@ export default function SopChecker() {
             },
           ]}
         />
+
+        <NextSteps from="sop-checker" steps={["cv-builder", "journey"]} heading="Also on Fledgy" className="mt-14" />
 
         <PageFaq
           title="SOP checker FAQ"
