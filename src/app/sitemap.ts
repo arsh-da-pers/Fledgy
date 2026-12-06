@@ -15,6 +15,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/personal-statement-checker",
     "/cv-checker",
     "/sop-checker",
+    "/cv-maker-for-students",
+    "/career-test",
     "/blog",
   ].map(
     (route) => ({

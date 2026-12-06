@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ToolLanding from "@/components/ToolLanding";
 import PageFaq from "@/components/PageFaq";
+import NextSteps from "@/components/NextSteps";
 
 export const metadata: Metadata = {
   title: "Free Personal Statement Checker — Instant Honest Feedback",
@@ -50,6 +51,8 @@ export default function PersonalStatementChecker() {
             },
           ]}
         />
+
+        <NextSteps from="personal-statement-checker" steps={["cv-builder", "journey"]} heading="Also on Fledgy" className="mt-14" />
 
         <PageFaq
           title="Personal statement checker FAQ"

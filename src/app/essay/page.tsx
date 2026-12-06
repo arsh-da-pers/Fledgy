@@ -8,6 +8,7 @@ import { ESSAY_ITERATIONS } from "@/lib/products";
 import ReferralInvite from "@/components/ReferralInvite";
 import AnalysisLoader from "@/components/AnalysisLoader";
 import NeedHelp from "@/components/NeedHelp";
+import NextSteps from "@/components/NextSteps";
 import { fireReferral } from "@/lib/referClient";
 import { uploadAndExtractText } from "@/lib/uploadAndExtract";
 import { track } from "@vercel/analytics";
@@ -401,6 +402,10 @@ export default function EssayPage() {
         )}
 
         {(result || error) && <NeedHelp className="mt-5" />}
+
+        {result && (
+          <NextSteps from="essay" steps={["cv-builder", "journey"]} className="mt-8" />
+        )}
 
         <PageFaq
           title="About Fledgy's essay scorer"
