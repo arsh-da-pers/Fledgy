@@ -3,6 +3,269 @@ import type { Post } from "@/lib/blog";
 // Add new posts to the top of this array. Each post needs a unique `slug`.
 export const posts: Post[] = [
   {
+    slug: "how-to-negotiate-a-raise",
+    title: "How to Negotiate a Raise (Without Threatening to Quit)",
+    description:
+      "A practical guide to negotiating a raise — researching your market rate, timing the ask, building a case, and what to say when the first answer is no.",
+    date: "2026-11-29",
+    excerpt:
+      "Asking for a raise badly is worse than not asking at all. Here's how to research your number, time the conversation, and actually get a yes.",
+    tags: ["salary negotiation", "career growth", "working professionals"],
+    body: [
+      {
+        type: "p",
+        text: "Most people either avoid asking for a raise entirely, or ask in a way that's easy to say no to: vague, poorly timed, and backed by feelings rather than numbers. A raise conversation is a negotiation, not a request for a favour, and it goes differently once you treat it that way. Here's how to prepare for one properly and actually improve your odds of a yes.",
+      },
+      { type: "h2", text: "Know your number before you walk in" },
+      {
+        type: "p",
+        text: "\"I'd like a raise\" is not a negotiating position — it's an opinion. Before you say anything to your manager, find out what your role is actually worth. Check salary benchmarking sites (Glassdoor, Levels.fyi, Payscale, or a sector-specific survey), talk to recruiters who work in your field, and if you can, compare notes with peers at similar companies. You're looking for a realistic range, not a single ambitious figure — then decide on a target number inside that range and a minimum you'd actually accept. Walking in with a specific, defensible number changes the entire tone of the conversation; it signals you've done the work, not just worked up the nerve.",
+      },
+      { type: "h2", text: "Time it so the answer is more likely to be yes" },
+      {
+        type: "p",
+        text: "The same request lands completely differently depending on when you make it. A few timing rules that actually matter:",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Ask after a tangible win**, not out of the blue — right after closing a big project, hitting a target, or taking on extra scope, while the impact is fresh.",
+          "**Avoid the obvious bad windows** — right after layoffs, during a hiring freeze, or when the company has just missed a public target. Timing doesn't need to be perfect, but it shouldn't be tone-deaf.",
+          "**Don't wait only for the annual review.** By the time formal review conversations happen, budgets are often already set. Raise it a few weeks ahead so your manager has time to make a case upward on your behalf.",
+          "**Give it room**, not a drive-by. Ask for a dedicated conversation (\"Can we grab 20 minutes to talk about my compensation?\") rather than squeezing it into the end of an unrelated meeting.",
+        ],
+      },
+      { type: "h2", text: "Build a one-page case, not a list of complaints" },
+      {
+        type: "p",
+        text: "Your manager usually has to justify your raise to someone else — finance, their own boss, a budget committee. Make that easy for them. Put together a short, specific summary of impact: outcomes with numbers where possible (revenue influenced, time saved, costs cut, team or scope grown), not just a list of tasks completed. Include market data you found in your research, and if it's relevant, a comparable offer or market rate for your role. Leave personal financial pressure, rent increases, or life events out of the pitch — they're understandable, but they don't move a business decision, and they shift the conversation away from the one argument that actually works: you are worth more than you currently cost.",
+      },
+      { type: "h2", text: "What to actually say" },
+      {
+        type: "p",
+        text: "Keep the ask direct and unapologetic. A structure that works well in practice: open by stating you'd like to discuss your compensation, walk through two or three concrete pieces of evidence of your impact, state your researched number, and then stop talking and let your manager respond. Resist the urge to soften the number before they've even reacted — undercutting yourself in the same breath as the ask is one of the most common ways people talk themselves down before the conversation even starts.",
+      },
+      { type: "h2", text: "Handling pushback without folding immediately" },
+      {
+        type: "ul",
+        items: [
+          "**\"We don't have the budget right now\"** — ask what would need to be true for budget to open up, and set a concrete date to revisit, rather than letting it drift indefinitely.",
+          "**A lowball counter-offer** — it's fine to say the number is lower than you were expecting given your research, and ask what's driving the gap.",
+          "**\"Let me think about it\"** — ask for a specific date you'll hear back by, in writing if possible, so it doesn't quietly disappear.",
+          "**Never threaten to quit** unless you genuinely mean it and have another offer in hand — an empty threat damages trust far more than it gains leverage.",
+        ],
+      },
+      { type: "h2", text: "If the answer is no" },
+      {
+        type: "p",
+        text: "A flat no with no explanation is a real signal worth paying attention to. But a \"not now\" with a reason is workable — get specific about what would change the answer, and when. If the gap is scope or performance, close it and come back with evidence. If the gap is simply that you're already paid at or above market and the company won't move past that, that's useful information too: it tells you whether the next raise you get here will be meaningfully bigger than cost-of-living, or whether the real move is testing your market value with an external offer.",
+      },
+      { type: "h2", text: "Keep your options real, not just theoretical" },
+      {
+        type: "p",
+        text: "The strongest negotiating position is having somewhere else to go, even if you never intend to leave — it's hard to ask confidently for your market rate if you've never actually checked what the market would pay you. If you're weighing whether to push harder internally or test the market, Fledgy's [career quiz](/careers) can help you think through which direction actually fits your skills and goals. And if testing the market becomes the real plan, make sure your [CV](/cv) reflects the impact you've been having, not just your job title — Fledgy's free CV scorer can tell you honestly whether it does.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-succeed-as-a-first-time-manager",
+    title: "How to Succeed as a First-Time Manager",
+    description:
+      "Practical advice for first-time managers: what actually changes about the job, how to handle your first 30 days, and the delegation and feedback mistakes that trip up new managers.",
+    date: "2026-11-22",
+    excerpt:
+      "Getting promoted into management isn't a bigger version of your old job — it's a different one. Here's what actually changes, and how to handle the first few months well.",
+    tags: ["management", "career growth", "working professionals", "leadership"],
+    body: [
+      {
+        type: "p",
+        text: "Most people get promoted into management because they were the best individual performer on the team — the sharpest engineer, the strongest closer, the analyst everyone went to with hard questions. Then the title changes, and so does the job, except almost nobody explains how much. The skills that earned the promotion — doing excellent work yourself — aren't the skills the new role actually tests. A lot of new managers spend their first six months either micromanaging out of anxiety or quietly retreating into their old habits because that's where they're comfortable. Here's what actually changes, and how to get through the first stretch well.",
+      },
+      { type: "h2", text: "The job isn't a bigger version of your old one" },
+      {
+        type: "p",
+        text: "This is the adjustment almost no one prepares you for. As an individual contributor, your value came from your own output — the code you shipped, the deals you closed, the reports you produced. As a manager, your output is your team's output, and most of what made you good at the old job barely applies to the new one. You're now responsible for things that don't show up on a task list: whether your team trusts you, whether they're growing, whether the right work gets prioritised, whether a quiet problem gets caught before it becomes a loud one. It's a genuinely different job, not the same one with more authority attached — and treating it like the same job is the single biggest reason new managers struggle.",
+      },
+      { type: "h2", text: "Your first 30 days: listen before you change anything" },
+      {
+        type: "p",
+        text: "The instinct once you're finally in charge is to fix things immediately — the process that's been annoying you for years, the teammate who seems to be underperforming, the meeting that wastes everyone's time. Resist it for the first month. You've inherited context you don't have yet: history, relationships, and reasons decisions were made that aren't obvious from the outside.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Run a real one-on-one with every person on your team, and ask what's working, what's frustrating, and what they'd change if they could.",
+          "Ask your own manager what success looks like for you in this role specifically, not generally.",
+          "Watch how work actually moves through your team before you redesign how it should.",
+          "Hold off on big changes until you understand why things are the way they are — even the ones that look obviously wrong at first glance.",
+        ],
+      },
+      { type: "h2", text: "Let go of being the best individual contributor in the room" },
+      {
+        type: "p",
+        text: "The hardest habit to break is stepping in to just do the work yourself, because you can usually do it faster than coaching someone else through it. It feels efficient in the moment and is almost always a mistake. Every time you take a task back instead of developing the person who should own it, you teach your team that you don't trust them with real responsibility — and you spend your time on work a manager shouldn't be doing instead of the work only a manager can do: removing obstacles, making decisions, developing people, and catching problems before they become emergencies. Delegating well doesn't mean disappearing; it means giving clear context and real ownership, then checking in rather than taking over.",
+      },
+      { type: "h2", text: "Give feedback like it's part of the job, not an occasional event" },
+      {
+        type: "p",
+        text: "New managers tend to avoid feedback until it's unavoidable, which means the first real conversation often happens only after a problem has gotten serious. Feedback works better small, specific, and frequent — both the corrective kind and the positive kind, which gets skipped even more often. \"That update to the client was really clear and caught the risk early\" takes ten seconds and makes someone more likely to do it again. \"That missed the deadline we agreed on — what got in the way?\" asked the same week, not the same quarter, fixes a pattern before it becomes a habit. Vague, rare feedback teaches people nothing either way.",
+      },
+      { type: "h2", text: "Mistakes that trip up almost every first-time manager" },
+      {
+        type: "ul",
+        items: [
+          "Trying to still be everyone's friend in the same way you were as a peer, instead of accepting that the relationship has genuinely changed.",
+          "Avoiding hard conversations until they're overdue, which makes them harder to have, not easier.",
+          "Measuring your own success by how busy you are instead of by what your team actually produces.",
+          "Assuming the skills that got you promoted are the skills you need now, instead of treating management as something to actively learn.",
+          "Going quiet with your own manager about how the transition is going, instead of asking for the support most companies genuinely want to give new managers.",
+        ],
+      },
+      { type: "h2", text: "Make sure this is the direction you actually want" },
+      {
+        type: "p",
+        text: "Some people take a management role because it was the only visible way to advance, then realise a year in that they miss doing the work itself more than they expected. That's worth sorting out early, rather than quietly resenting a role you fought to get. If you're not sure whether people management or a deeper individual-contributor track actually fits you better, Fledgy's [career quiz](/careers) can help map that against your real strengths. And once you've been managing for a few months, make sure your [CV](/cv) reflects that scope — leading a team is a different line than doing the work it used to describe.",
+      },
+    ],
+  },
+  {
+    slug: "visa-and-timeline-mistakes-when-applying-for-jobs-abroad",
+    title: "Visa and Timeline Mistakes to Avoid When Applying for Jobs Abroad",
+    description:
+      "Common visa and application-timeline mistakes job seekers make when applying for work abroad — and how to build a realistic timeline before you start applying.",
+    date: "2026-11-15",
+    excerpt:
+      "Relocating for work is as much a logistics problem as a career one. Here's where international job seekers lose months without realising it — and how to build a timeline that survives a real visa process.",
+    tags: ["visa", "job applications", "working abroad", "job seekers"],
+    body: [
+      {
+        type: "p",
+        text: "Relocating for a job is as much a logistics problem as a career one, and the mistakes that cost people the role aren't usually about the interview. They're about the calendar. Visa processing, sponsorship realities, and application windows run on their own schedule, independent of how strong a candidate you are, and getting the timing wrong can quietly take an otherwise winnable job off the table. Here's where international job seekers lose time without realising it, and how to build a timeline that actually holds up.",
+      },
+      { type: "h2", text: "Mistake 1: Researching the visa only after you have an offer" },
+      {
+        type: "p",
+        text: "Most job seekers treat visa logistics as a problem for later — something to figure out once an employer is actually interested. By then, you've lost the ability to shape the process. Some companies won't sponsor at all, some sponsor only for certain roles or seniority levels, and some have an annual quota or application window that may have already closed for the year. Researching this before you apply, not after you're offered the role, lets you target employers who can realistically hire you and avoid pouring weeks into an application that was never going to clear.",
+      },
+      { type: "h2", text: "Mistake 2: Assuming \"we sponsor visas\" means it's fast" },
+      {
+        type: "p",
+        text: "A job posting that mentions visa sponsorship tells you the company is willing, not that the process is quick. Depending on the country and visa category, processing can run anywhere from a few weeks to the better part of a year, and some routes (like the US H-1B) are capped and decided by an annual lottery rather than how qualified you are. Ask directly, early in the interview process, how long the company's sponsorship process has typically taken for similar hires — a vague answer is itself useful information about how much internal experience they actually have with it.",
+      },
+      { type: "h2", text: "Mistake 3: Applying to roles your visa route doesn't actually fit" },
+      {
+        type: "p",
+        text: "Many work visas come with conditions that have nothing to do with your skills: a minimum salary threshold, a shortage-occupation list, a licensing requirement, or a restriction on the size or type of sponsoring company. Applying broadly without checking these first means some of your strongest-looking applications were never eligible, however good your CV and interview are. A short search on your target country's official immigration or labour ministry site — not a forum post — is worth doing before, not after, you send the application.",
+      },
+      { type: "h2", text: "Mistake 4: Letting your current status run out mid-search" },
+      {
+        type: "p",
+        text: "If you're already in the target country on a student or other time-limited visa, the job hunt itself is racing a clock you can't extend. A new work visa rarely clears instantly once you accept an offer — there's usually a gap between signing and being legally authorised to start. Know exactly when your current status expires, and work backward from it: if there's any risk your authorisation lapses before a new visa is approved, you need to start earlier, build in a buffer, or look at bridging options specific to your situation well before the deadline arrives, not in the final weeks.",
+      },
+      { type: "h2", text: "Build the timeline backward from your target start date" },
+      {
+        type: "p",
+        text: "Once you know roughly how long sponsorship and processing take for your target country and visa category, work backward from the date you actually want to start, rather than forward from today. A few checkpoints that belong on that timeline:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Confirm sponsorship norms and realistic processing times for your target country and visa category before you apply broadly, not after.",
+          "Ask about sponsorship and timeline directly in early interview rounds — it's a reasonable question, not an awkward one.",
+          "Build in a buffer of several months beyond the stated processing time; official estimates are frequently optimistic.",
+          "If you're already in-country on another visa, map its expiry date against the realistic approval date for the new one, with room to spare.",
+          "Have your CV, cover letter, and any required supporting documents ready to move quickly once the right role appears — sponsorship timelines are long enough without adding weeks of your own delay at the start.",
+        ],
+      },
+      { type: "h2", text: "Don't let the application materials be the slow part" },
+      {
+        type: "p",
+        text: "Visa logistics take long enough on their own; the parts of the process you actually control shouldn't add to it. Before you start applying, make sure your [CV](/cv) is ready to send the moment a strong opportunity appears — Fledgy's free CV scorer rates it against real hiring norms for your target country and can generate a recruiter-ready rewrite in minutes. And if you're still weighing which roles or markets are realistically worth the move, the [career quiz](/careers) can help you narrow that down before you spend months on a timeline aimed in the wrong direction.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-ask-for-a-professional-reference",
+    title: "How to Ask for a Professional Reference (and Actually Get a Strong One)",
+    description:
+      "How to ask for a professional reference the right way — who to pick, what to send them, timing mistakes to avoid, and how to make sure they say something specific.",
+    date: "2026-11-08",
+    excerpt:
+      "A lukewarm or vague reference can quietly sink an offer after a great interview. Here's how to choose the right person, ask well, and set them up to say something specific.",
+    tags: ["references", "job applications", "working professionals", "career growth"],
+    body: [
+      {
+        type: "p",
+        text: "Most people spend hours on their CV and cover letter, then treat the reference check as an afterthought — a box to tick once the real work is done. That's a mistake. A reference check usually comes right before an offer, which means a flat or vague answer at that stage can undo weeks of strong interviews. Here's how to pick the right person, ask well, and make sure they actually say something useful when the call comes.",
+      },
+      { type: "h2", text: "Why a vague reference can cost you an offer" },
+      {
+        type: "p",
+        text: "Hiring managers don't call references to confirm you worked somewhere — they already know that from your CV. They're checking for something a résumé and an interview can't fully show: whether you're reliable under pressure, how you actually work with others, and whether anything you said in the interview holds up. A reference who answers in generic, hesitant terms — \"yeah, they were fine, did their job\" — plants a small doubt that's hard to undo, even after a great interview. The goal isn't just getting someone to say yes to being a reference. It's getting someone who will say something specific and genuinely positive when asked.",
+      },
+      { type: "h2", text: "Who to ask — and who to skip" },
+      {
+        type: "p",
+        text: "The best reference isn't always the most senior person you can name. It's the person who can speak to your actual work in detail.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Your direct manager, if the relationship was good.** They saw your day-to-day work and can speak to it with specifics — this is almost always the strongest option.",
+          "**A manager from a previous role**, if your current one doesn't know you're looking yet. Completely normal, and most hiring managers expect it.",
+          "**A cross-functional partner or client** who can speak to a specific project, especially useful if you worked closely with them on something measurable.",
+          "**A senior peer or project lead**, if you haven't had a formal manager in your current setup.",
+          "Skip someone senior but distant — a VP who barely knew your name will give a thinner reference than a team lead who worked with you daily, however impressive the title looks on paper.",
+          "Skip anyone you haven't spoken to in years, or anyone you're not confident will actually be positive. A hesitant reference is worse than one fewer reference.",
+        ],
+      },
+      { type: "h2", text: "How to actually ask" },
+      {
+        type: "p",
+        text: "Keep the ask short, specific, and easy to say yes — or no — to. Name the role, say why you thought of them, and give them a graceful way out if the timing or fit is wrong for them.",
+      },
+      {
+        type: "quote",
+        text: "\"Hi [Name] — I'm interviewing for a [role] at [company], and I'd love to list you as a reference if you're comfortable with that. We worked closely on [specific project], and I think you could speak well to [one or two specific things]. Totally understand if now isn't a good time — just let me know either way.\"",
+      },
+      { type: "h2", text: "Set them up to say something specific" },
+      {
+        type: "p",
+        text: "A reference who agrees but has no context will fall back on vague praise. Give them a short briefing so they don't have to reconstruct your working relationship from memory on the spot:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Your current, updated CV, so they can see how you're framing your experience now.",
+          "A one- or two-line summary of the role you're applying for and why it's a good next step.",
+          "Two or three specific moments or achievements you'd like them to be able to speak to, if asked — not a script, just helpful prompts.",
+          "Whether to expect a phone call, an email questionnaire, or an online form, and roughly when.",
+        ],
+      },
+      { type: "h2", text: "Timing: ask before you need it" },
+      {
+        type: "p",
+        text: "Don't wait until an employer asks for references to find out whether your chosen person is willing or available — by then you're often on a tight deadline. Ask as soon as you start interviewing seriously, not after you get an offer contingent on checks. It also helps to keep a running list of two or three people who could vouch for you, updated each time you change roles, so you're never starting from zero when you need one.",
+      },
+      { type: "h2", text: "Common mistakes that weaken a reference" },
+      {
+        type: "ul",
+        items: [
+          "Assuming they remember details they don't — without a briefing, even a strong supporter gives a thin answer.",
+          "Not telling them which role or company you're applying for, so their answers don't line up with what you've told the employer.",
+          "Choosing status over substance — a senior name who barely knew your work over someone closer to it.",
+          "Listing someone without asking first, which can produce an awkward or lukewarm response when they're caught off guard.",
+          "Going quiet afterwards — not thanking them, and not telling them how it went. A quick update matters if you'll ever want to ask them again.",
+        ],
+      },
+      { type: "h2", text: "Make the rest of your application match" },
+      {
+        type: "p",
+        text: "A strong reference confirms what the rest of your application already suggests — it doesn't do the convincing on its own. If your [CV](/cv) is the thing getting you to the reference stage, make sure it's making the strongest possible case before it gets there: Fledgy's free CV scorer rates it against real hiring norms and can generate a recruiter-ready rewrite. And if you're not yet sure which roles to be lining references up for in the first place, the [career quiz](/careers) can help narrow that down.",
+      },
+    ],
+  },
+  {
     slug: "how-to-write-a-cover-letter-for-jobs-abroad",
     title: "How to Write a Cover Letter for Jobs Abroad",
     description:
