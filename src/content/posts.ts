@@ -3,6 +3,72 @@ import type { Post } from "@/lib/blog";
 // Add new posts to the top of this array. Each post needs a unique `slug`.
 export const posts: Post[] = [
   {
+    slug: "how-to-write-a-resignation-letter",
+    title: "How to Write a Resignation Letter (and Leave on Good Terms)",
+    description:
+      "A practical guide to writing a resignation letter that's professional and brief — what to include, what to leave out, and how to handle the conversation around it.",
+    date: "2026-12-06",
+    excerpt:
+      "Resigning badly can cost you a reference, a network, or a future rehire. Here's how to write the letter and handle the conversation so you leave on good terms.",
+    tags: ["resignation letter", "career growth", "working professionals"],
+    body: [
+      {
+        type: "p",
+        text: "A resignation letter isn't the place to settle scores or explain every reason you're leaving — it's a short, formal record that you're resigning, when your last day is, and that you're handling the exit professionally. The real work of leaving well happens in the conversation with your manager and in how you spend your notice period, but the letter still matters: it's often the first thing HR files, and sometimes the thing a future reference-checker or rehire manager re-reads years later.",
+      },
+      { type: "h2", text: "What the letter actually needs to do" },
+      {
+        type: "p",
+        text: "Keep the goal narrow. A resignation letter exists to confirm, in writing, that you're resigning and when your employment ends — nothing more. It's not an exit interview, a list of grievances, or a place to justify your decision. The shorter and more neutral it is, the better it reads months later, whatever your relationship with the company looks like by then.",
+      },
+      { type: "h2", text: "A structure that works every time" },
+      {
+        type: "p",
+        text: "You don't need to reinvent this. A clean resignation letter covers five things, in this order:",
+      },
+      {
+        type: "ul",
+        items: [
+          "**A clear statement that you're resigning**, with your job title, right at the top — no need to bury it in a paragraph.",
+          "**Your last working day**, calculated from your notice period (check your contract — most roles require two to four weeks).",
+          "**A brief thank-you**, one or two sentences, genuine but general — you can be warmer in person or in a separate note if you want to.",
+          "**An offer to help with the transition** — handing off documents, training a replacement, or finishing specific projects before you leave.",
+          "**Your signature and the date**, even on an email. Keep the whole thing under half a page.",
+        ],
+      },
+      { type: "h2", text: "What to leave out" },
+      {
+        type: "p",
+        text: "Don't explain why you're leaving, criticise your manager or the company, mention your new employer or salary, or use the letter to vent. None of that helps you, and all of it can resurface later — in a reference check, a legal dispute, or simply in someone's memory of you. If you want to give feedback on your way out, do it verbally in an exit interview, where it's expected and less permanent, and even then, keep it specific and constructive rather than personal.",
+      },
+      { type: "h2", text: "Tell your manager before you send anything" },
+      {
+        type: "p",
+        text: "The letter should never be how your manager finds out you're leaving. Have the conversation first, in person or on a call, and keep it brief and calm: state that you've decided to move on, give your last day, and thank them for the opportunity. Only after that conversation should the written letter or email follow, usually the same day, as the formal record HR needs. Skipping straight to an email — especially late on a Friday — reads as avoidant and tends to be remembered.",
+      },
+      { type: "h2", text: "Handling a counteroffer without feeling pressured" },
+      {
+        type: "p",
+        text: "Many resignations trigger a counteroffer: more money, a new title, a promise that things will change. Decide beforehand whether you're open to one, because being asked on the spot makes it hard to think clearly. If the real reasons you're leaving are about money alone, a counteroffer might genuinely fix it. If they're about growth, management, or culture, a raise rarely addresses the actual problem — and the reasons that pushed you to look tend to resurface within a year. Whatever you decide, you can take a day to think it over; you don't owe anyone an answer in the room.",
+      },
+      { type: "h2", text: "Common mistakes that burn bridges" },
+      {
+        type: "ul",
+        items: [
+          "**Resigning by text or a one-line email**, with no conversation at all — it's the fastest way to be remembered badly.",
+          "**Giving less notice than your contract requires**, which can affect your final pay, your reference, and how the whole exit is remembered.",
+          "**Coasting visibly during notice** — disengaging from work the moment you've resigned is noticed, and it's what people recall when your name comes up later.",
+          "**Oversharing on the way out**, in the letter, in Slack, or in the exit interview — specific and professional feedback helps; a farewell rant doesn't.",
+          "**Not documenting your handover**, leaving whoever inherits your work with no notes, logins, or context.",
+        ],
+      },
+      {
+        type: "p",
+        text: "However the exit feels in the moment, the letter and the notice period are the last impression you leave — and that impression follows you into references and, sometimes, back into the same industry a few years later. Once you've resigned, it's worth getting your CV in shape before you need it: Fledgy's [free CV scorer](/cv) rates it against real hiring norms and can generate a recruiter-ready rewrite, and if you're not yet sure what you want next, the [career quiz](/careers) can help you figure out the direction before you start applying.",
+      },
+    ],
+  },
+  {
     slug: "how-to-negotiate-a-raise",
     title: "How to Negotiate a Raise (Without Threatening to Quit)",
     description:
