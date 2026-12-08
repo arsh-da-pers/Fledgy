@@ -334,6 +334,16 @@
       "images": [
         "https://fledgy.guide/ig/story_quiz_cv_bullet_01.jpg"
       ]
+    },
+    {
+      "id": "story-reveal-cv-bullet",
+      "type": "story",
+      "caption_file": "captions/story-reveal-cv-bullet.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-08",
+      "images": [
+        "https://fledgy.guide/ig/story_reveal_cv_bullet_01.jpg"
+      ]
     }
   ]
 }
