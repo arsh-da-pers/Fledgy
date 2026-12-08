@@ -9,6 +9,7 @@ import ReferralInvite from "@/components/ReferralInvite";
 import AnalysisLoader from "@/components/AnalysisLoader";
 import NeedHelp from "@/components/NeedHelp";
 import NextSteps from "@/components/NextSteps";
+import Link from "next/link";
 import { fireReferral } from "@/lib/referClient";
 import { uploadAndExtractText } from "@/lib/uploadAndExtract";
 import { track } from "@vercel/analytics";
@@ -253,6 +254,15 @@ export default function EssayPage() {
               subheading="Every fix we found, plus your essay rewritten in your own voice — not replaced with generic prose."
             />
             <ReferralInvite email={email} />
+            {/* Clarity, Dec 2026: people who hit the free limit came back
+                again and again and left with nothing. The cards below only
+                showed next to a result, so they never saw a free tool. */}
+            <NextSteps
+              from="essay-limit"
+              steps={["cv-builder", "journey"]}
+              heading="Free on Fledgy while you decide"
+              className="mt-8"
+            />
           </div>
         )}
         {error && !paywall && (
@@ -306,6 +316,22 @@ export default function EssayPage() {
                   Yours to keep.
                 </>
               )}
+            </p>
+            <p className="mt-2 text-xs text-ink-muted">
+              Also free on Fledgy:{" "}
+              <Link
+                href="/cv-builder?utm_source=essay-inline&utm_medium=next_step"
+                className="font-semibold text-brand-teal underline"
+              >
+                build your CV (free blueprint)
+              </Link>{" "}
+              ·{" "}
+              <Link
+                href="/journey/start?utm_source=essay-inline&utm_medium=next_step"
+                className="font-semibold text-brand-teal underline"
+              >
+                find your career direction
+              </Link>
             </p>
 
             <div className="mt-6 border-t border-line pt-6">
@@ -401,11 +427,11 @@ export default function EssayPage() {
           </div>
         )}
 
-        {(result || error) && <NeedHelp className="mt-5" />}
-
         {result && (
           <NextSteps from="essay" steps={["cv-builder", "journey"]} className="mt-8" />
         )}
+
+        {(result || error) && <NeedHelp className="mt-5" />}
 
         <PageFaq
           title="About Fledgy's essay scorer"
