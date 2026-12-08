@@ -219,6 +219,7 @@ def build_container(item, env):
     if kind == "story":
         r = api("POST", "%s/media" % ig,
                 {"image_url": item["images"][0], "media_type": "STORIES"}, env)
+        wait_ready(r["id"], env)
         return r["id"]
 
     if kind == "carousel":
@@ -317,7 +318,8 @@ def story_lane(args, github_mode):
         container = build_container(item, env)
         res = api("POST", "%s/media_publish" % env["IG_USER_ID"], {"creation_id": container}, env)
     except (Exception, SystemExit) as ex:
-        print("STORY_FAILED %s: %s" % (item["id"], str(ex)[:200]))
+        print("STORY_FAILED %s: %s" % (item["id"], str(ex)[:300]))
+        print("::warning::Story %s failed: %s" % (item["id"], str(ex)[:300]))
         return
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     item["published"] = True
