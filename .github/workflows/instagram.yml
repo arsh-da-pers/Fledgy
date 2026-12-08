@@ -26,6 +26,12 @@ jobs:
       - name: Check token and queue
         run: |
           test -n "$IG_ACCESS_TOKEN" || { echo "::error::Add the IG_ACCESS_TOKEN secret"; exit 1; }
+          python3 -c "
+          import json, os, urllib.request, urllib.parse
+          q = urllib.parse.urlencode({'fields': 'username', 'access_token': os.environ['IG_ACCESS_TOKEN']})
+          u = 'https://graph.facebook.com/%s/%s?%s' % (os.environ['IG_API_VERSION'], os.environ['IG_USER_ID'], q)
+          print('TOKEN_OK for @' + json.load(urllib.request.urlopen(u, timeout=30))['username'])
+          " || { echo "::error::Instagram rejected IG_ACCESS_TOKEN (expired or pasted wrong)"; exit 1; }
           python3 ig-bot/publish.py --status
 
       - name: Publish if due
