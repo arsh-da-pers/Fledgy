@@ -49,13 +49,13 @@ export default function CvFormatPage({ params }: { params: { country: string } }
         href={tagged("/cv-builder", c.slug)}
         className="rounded-lg bg-brand-orange px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-orange"
       >
-        Build my CV for {c.short} →
+        Build my CV for {c.name} →
       </Link>
       <Link
         href={tagged("/cv", c.slug)}
         className="rounded-lg border border-brand-teal px-5 py-3 text-sm font-semibold text-brand-teal hover:bg-brand-teal-tint"
       >
-        Score my CV for {c.short}
+        Score my CV for {c.name}
       </Link>
     </div>
   );
