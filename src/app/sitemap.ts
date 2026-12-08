@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/blog";
+import { cvFormats } from "@/content/cvFormats";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://fledgy.guide";
@@ -17,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/sop-checker",
     "/cv-maker-for-students",
     "/career-test",
+    "/cv-format",
+    ...cvFormats.map((c) => `/cv-format/${c.slug}`),
     "/blog",
   ].map(
     (route) => ({
