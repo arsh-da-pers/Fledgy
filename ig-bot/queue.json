@@ -344,6 +344,16 @@
       "images": [
         "https://fledgy.guide/ig/story_reveal_cv_bullet_01.jpg"
       ]
+    },
+    {
+      "id": "story-teaser-sop-rate",
+      "type": "story",
+      "caption_file": "captions/story-teaser-sop-rate.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-08",
+      "images": [
+        "https://fledgy.guide/ig/story_teaser_sop_rate_01.jpg"
+      ]
     }
   ]
 }
