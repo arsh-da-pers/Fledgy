@@ -1,0 +1,45 @@
+name: Instagram publish
+
+on:
+  schedule:
+    - cron: "10 15 * * *"   # 19:10 Dubai
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: "17841442010328128"
+      IG_API_VERSION: v26.0
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check token and queue
+        run: |
+          test -n "$IG_ACCESS_TOKEN" || { echo "::error::Add the IG_ACCESS_TOKEN secret"; exit 1; }
+          python3 ig-bot/publish.py --status
+
+      - name: Publish if due
+        if: hashFiles('ig-bot/ENABLED') != ''
+        run: python3 ig-bot/publish.py
+
+      - name: Save state
+        if: hashFiles('ig-bot/ENABLED') != ''
+        run: |
+          git config user.name "Fledgy Instagram agent"
+          git config user.email "arshkiran@fledgy.guide"
+          git add ig-bot/queue.json ig-bot/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "IG: published (state) [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

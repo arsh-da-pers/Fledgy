@@ -1,0 +1,329 @@
+{
+  "_note": "HALTED 2026-09-02: assets in ~/Desktop/Posts are Arsh's ARCHIVE of already-published work, not a backlog. Everything here was already on the grid. Do NOT seed the queue from that folder again \u2014 check the live grid via the API first. Add only genuinely new assets.",
+  "base_url": "https://fledgy.guide/ig/",
+  "items": [
+    {
+      "id": "reel-ps-ratings",
+      "type": "reel",
+      "video_url": "https://fledgy.guide/ig/reel_ps_ratings.mp4",
+      "caption_file": "captions/reel_ps_ratings.txt",
+      "auto": false,
+      "reason": "sequel to the 114K CV-ratings reel. Post BY HAND from @arshkiran_ with @fledgy.guide as collaborator and a trending sound (video is silent). To let publish.py post it instead: push public/ig/reel_ps_ratings.mp4 via GitHub Desktop and set auto to true.",
+      "published": false
+    },
+    {
+      "id": "sw-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/sw_01.jpg",
+        "https://fledgy.guide/ig/sw_02.jpg",
+        "https://fledgy.guide/ig/sw_03.jpg",
+        "https://fledgy.guide/ig/sw_04.jpg",
+        "https://fledgy.guide/ig/sw_05.jpg",
+        "https://fledgy.guide/ig/sw_06.jpg",
+        "https://fledgy.guide/ig/sw_07.jpg"
+      ],
+      "caption_file": "captions/sw_carousel.txt",
+      "published": true,
+      "published_at": "2026-09-02T19:56:50+00:00",
+      "media_id": "18620540077034559"
+    },
+    {
+      "id": "reel-cv-chat",
+      "type": "reel",
+      "video_url": "https://fledgy.guide/ig/reel_cv_chat.mp4",
+      "caption_file": "captions/reel_cv_chat.txt",
+      "published": true,
+      "posted_by": "pre-existing",
+      "note": "posted 2026-08-14"
+    },
+    {
+      "id": "story-flag-q",
+      "type": "story",
+      "images": [
+        "https://fledgy.guide/ig/story_1_flag_q.jpg"
+      ],
+      "caption": "",
+      "auto": false,
+      "reason": "needs a POLL sticker (red flag / green flag) \u2014 API can't attach stickers; post the answer frame story_2_flag_a 1-2h later",
+      "published": false
+    },
+    {
+      "id": "cv-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/cv_01.jpg",
+        "https://fledgy.guide/ig/cv_02.jpg",
+        "https://fledgy.guide/ig/cv_03.jpg",
+        "https://fledgy.guide/ig/cv_04.jpg",
+        "https://fledgy.guide/ig/cv_05.jpg",
+        "https://fledgy.guide/ig/cv_06.jpg",
+        "https://fledgy.guide/ig/cv_07.jpg"
+      ],
+      "caption_file": "captions/cv_carousel.txt",
+      "published": true,
+      "posted_by": "pre-existing",
+      "note": "posted 2026-08-18"
+    },
+    {
+      "id": "reel-face-to-camera",
+      "type": "reel",
+      "caption": "",
+      "auto": false,
+      "reason": "needs filming - face-to-camera outperforms text graphics 233 likes to 8 on this account. Script ready: REEL_SCRIPT_guess_the_opener.md (interactive comment-and-reveal, ~32s). Post as @arshkiran_ + @fledgy.guide collab by hand, not via publish.py.",
+      "published": false
+    },
+    {
+      "id": "story-thisorthat",
+      "type": "story",
+      "images": [
+        "https://fledgy.guide/ig/story_4_thisorthat.jpg"
+      ],
+      "caption_file": "captions/story_thisorthat.txt",
+      "published": false,
+      "auto": false,
+      "reason": "unverified \u2014 story assets may already have been used; stories don't appear on the grid so this can't be checked via the API. Confirm with Arsh before publishing."
+    },
+    {
+      "id": "essay-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/essay_01.jpg",
+        "https://fledgy.guide/ig/essay_02.jpg",
+        "https://fledgy.guide/ig/essay_03.jpg",
+        "https://fledgy.guide/ig/essay_04.jpg",
+        "https://fledgy.guide/ig/essay_05.jpg",
+        "https://fledgy.guide/ig/essay_06.jpg",
+        "https://fledgy.guide/ig/essay_07.jpg"
+      ],
+      "caption_file": "captions/essay_carousel.txt",
+      "published": true,
+      "posted_by": "pre-existing",
+      "note": "posted 2026-08-12"
+    },
+    {
+      "id": "story-rate",
+      "type": "story",
+      "images": [
+        "https://fledgy.guide/ig/story_3_rate.jpg"
+      ],
+      "caption": "",
+      "auto": false,
+      "reason": "needs an EMOJI SLIDER sticker \u2014 the whole mechanic; API can't attach it",
+      "published": false
+    },
+    {
+      "id": "canada-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/canada_01.jpg",
+        "https://fledgy.guide/ig/canada_02.jpg",
+        "https://fledgy.guide/ig/canada_03.jpg",
+        "https://fledgy.guide/ig/canada_04.jpg"
+      ],
+      "caption_file": "captions/canada_carousel.txt",
+      "published": true,
+      "posted_by": "pre-existing",
+      "note": "posted 2026-08-04"
+    },
+    {
+      "id": "story-truths",
+      "type": "story",
+      "images": [
+        "https://fledgy.guide/ig/story_5_truths.jpg"
+      ],
+      "caption": "",
+      "auto": false,
+      "reason": "needs a QUIZ sticker (1/2/3, answer 3) \u2014 API can't attach it; post story_6_truths_a as the reveal",
+      "published": false
+    },
+    {
+      "id": "tmay-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/tmay_01.jpg",
+        "https://fledgy.guide/ig/tmay_02.jpg",
+        "https://fledgy.guide/ig/tmay_03.jpg",
+        "https://fledgy.guide/ig/tmay_04.jpg",
+        "https://fledgy.guide/ig/tmay_05.jpg",
+        "https://fledgy.guide/ig/tmay_06.jpg",
+        "https://fledgy.guide/ig/tmay_07.jpg"
+      ],
+      "caption_file": "captions/tmay_carousel.txt",
+      "note": "NEW content, built 2026-09-03; checked against the live grid via API \u2014 no overlap.",
+      "published": true,
+      "published_at": "2026-09-02T20:05:37+00:00",
+      "media_id": "18199520101373843"
+    },
+    {
+      "id": "star-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/star_01.jpg",
+        "https://fledgy.guide/ig/star_02.jpg",
+        "https://fledgy.guide/ig/star_03.jpg",
+        "https://fledgy.guide/ig/star_04.jpg",
+        "https://fledgy.guide/ig/star_05.jpg",
+        "https://fledgy.guide/ig/star_06.jpg",
+        "https://fledgy.guide/ig/star_07.jpg"
+      ],
+      "caption_file": "captions/star_carousel.txt",
+      "note": "NEW The STAR method, properly. Built 2026-09-03 to the brand book; checked against the live grid \u2014 no overlap.",
+      "published": true,
+      "published_at": "2026-09-06T20:24:22+00:00",
+      "media_id": "18119836228925454"
+    },
+    {
+      "id": "ats-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/ats_01.jpg",
+        "https://fledgy.guide/ig/ats_02.jpg",
+        "https://fledgy.guide/ig/ats_03.jpg",
+        "https://fledgy.guide/ig/ats_04.jpg",
+        "https://fledgy.guide/ig/ats_05.jpg",
+        "https://fledgy.guide/ig/ats_06.jpg",
+        "https://fledgy.guide/ig/ats_07.jpg",
+        "https://fledgy.guide/ig/ats_08.jpg"
+      ],
+      "caption_file": "captions/ats_carousel.txt",
+      "note": "NEW How to get past the ATS. Built 2026-09-03 to the brand book; checked against the live grid \u2014 no overlap.",
+      "published": true,
+      "published_at": "2026-09-10T17:02:37+00:00",
+      "media_id": "18147707671547184"
+    },
+    {
+      "id": "timeline-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/timeline_01.jpg",
+        "https://fledgy.guide/ig/timeline_02.jpg",
+        "https://fledgy.guide/ig/timeline_03.jpg",
+        "https://fledgy.guide/ig/timeline_04.jpg",
+        "https://fledgy.guide/ig/timeline_05.jpg",
+        "https://fledgy.guide/ig/timeline_06.jpg",
+        "https://fledgy.guide/ig/timeline_07.jpg",
+        "https://fledgy.guide/ig/timeline_08.jpg"
+      ],
+      "caption_file": "captions/timeline_carousel.txt",
+      "note": "NEW Study-abroad application timeline, backwards. Built 2026-09-03 to the brand book; checked against the live grid \u2014 no overlap.",
+      "published": true,
+      "published_at": "2026-09-15T16:59:25+00:00",
+      "media_id": "18186370819409559"
+    },
+    {
+      "id": "ucas3-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/ucas3_01.jpg",
+        "https://fledgy.guide/ig/ucas3_02.jpg",
+        "https://fledgy.guide/ig/ucas3_03.jpg",
+        "https://fledgy.guide/ig/ucas3_04.jpg",
+        "https://fledgy.guide/ig/ucas3_05.jpg",
+        "https://fledgy.guide/ig/ucas3_06.jpg",
+        "https://fledgy.guide/ig/ucas3_07.jpg",
+        "https://fledgy.guide/ig/ucas3_08.jpg"
+      ],
+      "caption_file": "captions/ucas3_carousel.txt",
+      "note": "NEW UCAS three-question format (2026 entry onwards). Built 2026-09-10 to the brand book; grid checked - no overlap. TIMELY: 15 Oct Oxbridge/medicine deadline. NEEDS the JPEGs pushed to fledgy.guide/ig/ first.",
+      "published": true,
+      "published_at": "2026-09-30T16:54:02+00:00",
+      "media_id": "18117472855948260"
+    },
+    {
+      "id": "switch-carousel",
+      "type": "carousel",
+      "images": [
+        "https://fledgy.guide/ig/switch_01.jpg",
+        "https://fledgy.guide/ig/switch_02.jpg",
+        "https://fledgy.guide/ig/switch_03.jpg",
+        "https://fledgy.guide/ig/switch_04.jpg",
+        "https://fledgy.guide/ig/switch_05.jpg",
+        "https://fledgy.guide/ig/switch_06.jpg",
+        "https://fledgy.guide/ig/switch_07.jpg",
+        "https://fledgy.guide/ig/switch_08.jpg"
+      ],
+      "caption_file": "captions/switch_carousel.txt",
+      "note": "NEW Career-change CV structure. Built 2026-09-10 to the brand book. Grid check: adjacent to the 22 Aug 'changing careers' post but that one is general advice, this is concrete CV structure. NEEDS the JPEGs pushed to fledgy.guide/ig/ first.",
+      "published": true,
+      "published_at": "2026-10-05T18:48:45+00:00",
+      "media_id": "18104618759365077"
+    },
+    {
+      "id": "reel-skim",
+      "type": "reel",
+      "video_url": "https://fledgy.guide/ig/reel_skim.mp4",
+      "caption_file": "captions/reel_skim.txt",
+      "note": "NEW 2026-10-08. '7 seconds' CV-skim reel with voice-over + SFX (make_skim_reel.py). Replaces the skim carousel (same concept). Pushing the mp4 = go-ahead for auto-post; if posting by hand as @arshkiran_ collab instead, mark published here first.",
+      "published": true,
+      "posted_by": "hand (@arshkiran_ route)",
+      "published_at": "2026-10-07"
+    },
+    {
+      "id": "cv-by-country",
+      "type": "carousel",
+      "caption_file": "captions/cv-by-country.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-05",
+      "images": [
+        "https://fledgy.guide/ig/cv_by_country_01.jpg",
+        "https://fledgy.guide/ig/cv_by_country_02.jpg",
+        "https://fledgy.guide/ig/cv_by_country_03.jpg",
+        "https://fledgy.guide/ig/cv_by_country_04.jpg",
+        "https://fledgy.guide/ig/cv_by_country_05.jpg",
+        "https://fledgy.guide/ig/cv_by_country_06.jpg",
+        "https://fledgy.guide/ig/cv_by_country_07.jpg",
+        "https://fledgy.guide/ig/cv_by_country_08.jpg"
+      ],
+      "published": true,
+      "published_at": "2026-12-05T14:48:25+00:00",
+      "media_id": "18138476698737035"
+    },
+    {
+      "id": "interview-answers",
+      "type": "carousel",
+      "caption_file": "captions/interview-answers.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-08",
+      "images": [
+        "https://fledgy.guide/ig/interview_answers_01.jpg",
+        "https://fledgy.guide/ig/interview_answers_02.jpg",
+        "https://fledgy.guide/ig/interview_answers_03.jpg",
+        "https://fledgy.guide/ig/interview_answers_04.jpg",
+        "https://fledgy.guide/ig/interview_answers_05.jpg",
+        "https://fledgy.guide/ig/interview_answers_06.jpg",
+        "https://fledgy.guide/ig/interview_answers_07.jpg",
+        "https://fledgy.guide/ig/interview_answers_08.jpg",
+        "https://fledgy.guide/ig/interview_answers_09.jpg"
+      ],
+      "published": true,
+      "published_at": "2026-12-08T19:04:53+00:00",
+      "media_id": "18083510039720520"
+    },
+    {
+      "id": "journey-reel",
+      "type": "reel",
+      "caption_file": "captions/journey-reel.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-08",
+      "video_url": "https://fledgy.guide/ig/journey_reel.mp4"
+    },
+    {
+      "id": "sop-rate-lines",
+      "type": "carousel",
+      "caption_file": "captions/sop-rate-lines.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-08",
+      "images": [
+        "https://fledgy.guide/ig/sop_rate_lines_01.jpg",
+        "https://fledgy.guide/ig/sop_rate_lines_02.jpg",
+        "https://fledgy.guide/ig/sop_rate_lines_03.jpg",
+        "https://fledgy.guide/ig/sop_rate_lines_04.jpg",
+        "https://fledgy.guide/ig/sop_rate_lines_05.jpg",
+        "https://fledgy.guide/ig/sop_rate_lines_06.jpg",
+        "https://fledgy.guide/ig/sop_rate_lines_07.jpg",
+        "https://fledgy.guide/ig/sop_rate_lines_08.jpg"
+      ]
+    }
+  ]
+}
