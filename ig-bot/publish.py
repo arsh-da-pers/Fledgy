@@ -24,6 +24,7 @@ REPO_IG = os.path.expanduser("~/Documents/GitHub/Fledgy/public/ig")
 STATE = os.path.join(HERE, "state.json")
 GRAPH = "https://graph.facebook.com"
 MIN_GAP_DAYS = 2  # ~3.5 posts/week (Arsh's 3-4/week target)
+STORY_GAP_HOURS = 40  # stories run on their own lane: at most ~4/week
 
 
 def load_env():
@@ -260,11 +261,14 @@ def needs_human(item):
     return None
 
 
-def pick_next(queue):
-    """First auto-publishable unpublished item, in queue order."""
+def pick_next(queue, lane="feed"):
+    """First auto-publishable unpublished item of this lane, in queue order.
+    lane "feed" = posts/carousels/reels; lane "story" = stories (own schedule)."""
     pending_human = []
     for item in queue["items"]:
         if item.get("published"):
+            continue
+        if (item["type"] == "story") != (lane == "story"):
             continue
         why = needs_human(item)
         if why:
@@ -283,6 +287,36 @@ def due_in(state):
     return nxt - datetime.now(timezone.utc)
 
 
+def story_lane(args, github_mode):
+    """Publish the next auto story when STORY_GAP_HOURS have passed. Separate
+    from the feed gap, so stories never use up a feed slot."""
+    queue = read_json(QUEUE, {"items": []})
+    state = read_json(STATE, {})
+    item, _ = pick_next(queue, "story")
+    last = state.get("last_story_utc")
+    left = 0.0
+    if last:
+        prev = datetime.fromisoformat(last.replace("Z", "+00:00"))
+        left = (prev + timedelta(hours=STORY_GAP_HOURS) - datetime.now(timezone.utc)).total_seconds() / 3600
+    if args.status:
+        print("Stories: next %s, %s" % (item["id"] if item else "NONE queued",
+              "due now" if left <= 0 else "due in %.0fh" % left))
+        return
+    if github_mode or args.notify or args.dry_run or item is None or left > 0:
+        return
+    env = load_env()
+    container = build_container(item, env)
+    res = api("POST", "%s/media_publish" % env["IG_USER_ID"], {"creation_id": container}, env)
+    now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    item["published"] = True
+    item["published_at"] = now
+    item["media_id"] = res.get("id")
+    write_json(QUEUE, queue)
+    state["last_story_utc"] = now
+    write_json(STATE, state)
+    print("PUBLISHED_STORY %s -> media_id %s" % (item["id"], res.get("id")))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--status", action="store_true")
@@ -299,7 +333,11 @@ def main():
                    and not os.environ.get("GITHUB_ACTIONS"))
     if github_mode:
         sync_from_github()
+    feed(args, github_mode)
+    story_lane(args, github_mode)
 
+
+def feed(args, github_mode):
     queue = read_json(QUEUE, {"items": []})
     state = read_json(STATE, {})
 
@@ -348,7 +386,7 @@ def main():
     if github_mode:
         print("PUBLISHING_ON_GITHUB: GitHub Actions posts daily at 19:10 Dubai "
               "(next due in %.1f days, next item %s). Nothing to do here."
-              % (max(0, gap.total_seconds()) / 86400, item["id"]))
+              % (max(0, gap.total_seconds()) / 86400, item["id"] if item else "none"))
         return
 
     if gap.total_seconds() > 0 and not args.force:
