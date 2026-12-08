@@ -39,7 +39,9 @@ jobs:
         run: python3 ig-bot/publish.py
 
       - name: Save state
-        if: hashFiles('ig-bot/ENABLED') != ''
+        # always(): even if publishing errored after a post went out, record it,
+        # so the same post is never published twice.
+        if: always() && hashFiles('ig-bot/ENABLED') != ''
         run: |
           git config user.name "Fledgy Instagram agent"
           git config user.email "arshkiran@fledgy.guide"

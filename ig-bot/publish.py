@@ -304,9 +304,21 @@ def story_lane(args, github_mode):
         return
     if github_mode or args.notify or args.dry_run or item is None or left > 0:
         return
-    env = load_env()
-    container = build_container(item, env)
-    res = api("POST", "%s/media_publish" % env["IG_USER_ID"], {"creation_id": container}, env)
+    # A story must never break the run: a failed story would otherwise stop the
+    # workflow before it saves a feed post's state, and the post could go twice.
+    import urllib.request as _u
+    try:
+        _u.urlopen(_u.Request(item["images"][0], method="HEAD"), timeout=20)
+    except Exception:
+        print("STORY_SKIPPED %s: image not live yet (%s)" % (item["id"], item["images"][0]))
+        return
+    try:
+        env = load_env()
+        container = build_container(item, env)
+        res = api("POST", "%s/media_publish" % env["IG_USER_ID"], {"creation_id": container}, env)
+    except (Exception, SystemExit) as ex:
+        print("STORY_FAILED %s: %s" % (item["id"], str(ex)[:200]))
+        return
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     item["published"] = True
     item["published_at"] = now
