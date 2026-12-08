@@ -324,6 +324,16 @@
         "https://fledgy.guide/ig/sop_rate_lines_07.jpg",
         "https://fledgy.guide/ig/sop_rate_lines_08.jpg"
       ]
+    },
+    {
+      "id": "story-quiz-cv-bullet",
+      "type": "story",
+      "caption_file": "captions/story-quiz-cv-bullet.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-08",
+      "images": [
+        "https://fledgy.guide/ig/story_quiz_cv_bullet_01.jpg"
+      ]
     }
   ]
 }
