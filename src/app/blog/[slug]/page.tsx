@@ -4,6 +4,63 @@ import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug } from "@/lib/blog";
 import PostBody from "@/components/PostBody";
 
+// The box at the end of every post points to the tool that matches the post's
+// topic. It used to say "Score my essay" on every post, career and CV posts
+// included, which sent most blog readers to the essay checker and none to the
+// CV builder or the Journey.
+type CtaTopic = "essay" | "cv" | "cv-first" | "career";
+
+const ESSAY_TAGS = [
+  "sop", "statement of purpose", "personal statement", "essays", "scholarships",
+  "university applications", "graduate applications", "recommendation letters",
+  "admissions", "study abroad",
+];
+const CV_TAGS = [
+  "cv", "resume", "cover letter", "ats", "linkedin", "job applications", "interviews",
+];
+const FIRST_CV_TAGS = ["students", "graduates"];
+
+function ctaTopic(tags: string[]): CtaTopic {
+  const t = tags.map((x) => x.toLowerCase());
+  const has = (list: string[]) => t.some((x) => list.includes(x));
+  if (has(ESSAY_TAGS)) return "essay";
+  if (has(CV_TAGS)) return has(FIRST_CV_TAGS) ? "cv-first" : "cv";
+  return "career";
+}
+
+type CtaLink = { href: string; label: string };
+const CTAS: Record<CtaTopic, { title: string; body: string; primary: CtaLink; secondary: CtaLink }> = {
+  essay: {
+    title: "Ready to put this into practice?",
+    body: "Get your essay, SOP or personal statement scored, with the fixes that matter most. Free to try.",
+    primary: { href: "/essay", label: "Score my essay" },
+    secondary: { href: "/cv-builder", label: "Build my CV" },
+  },
+  cv: {
+    title: "Ready to put this into practice?",
+    body: "Get your CV scored out of 100 against what recruiters in your target country look for. Free to try.",
+    primary: { href: "/cv", label: "Score my CV" },
+    secondary: { href: "/cv-builder", label: "Build a new CV" },
+  },
+  "cv-first": {
+    title: "Ready to write your first CV?",
+    body: "Answer guided questions about your studies, projects and part-time work, and Fledgy builds a CV for your target country. The blueprint is free.",
+    primary: { href: "/cv-builder", label: "Build my first CV" },
+    secondary: { href: "/cv", label: "Score my CV" },
+  },
+  career: {
+    title: "Not sure which direction is right for you?",
+    body: "A free 10-minute test maps your personality, aptitude and work style, then shows the careers worth exploring.",
+    primary: { href: "/journey/start", label: "Find my direction" },
+    secondary: { href: "/cv", label: "Score my CV" },
+  },
+};
+
+// Tagged so Vercel Analytics → UTM Parameters shows which post sent the click.
+function ctaHref(href: string, slug: string) {
+  return `${href}?utm_source=blog&utm_medium=post_cta&utm_campaign=${encodeURIComponent(slug)}`;
+}
+
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }));
 }
@@ -57,6 +114,8 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
         }
       : null;
 
+  const cta = CTAS[ctaTopic(post.tags)];
+
   const formattedDate = new Date(post.date).toLocaleDateString("en-US", {
     year: "numeric",
     month: "long",
@@ -100,24 +159,20 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
         )}
 
         <div className="mt-12 rounded-xl border border-line bg-white p-6">
-          <p className="text-[15px] font-semibold text-ink">
-            Ready to put this into practice?
-          </p>
-          <p className="mt-1 text-[15px] text-ink-muted">
-            Get instant, honest AI feedback on your essay or CV — free to try.
-          </p>
+          <p className="text-[15px] font-semibold text-ink">{cta.title}</p>
+          <p className="mt-1 text-[15px] text-ink-muted">{cta.body}</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link
-              href="/essay"
+              href={ctaHref(cta.primary.href, post.slug)}
               className="rounded-lg bg-brand-orange px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-orange"
             >
-              Score my essay
+              {cta.primary.label}
             </Link>
             <Link
-              href="/cv"
+              href={ctaHref(cta.secondary.href, post.slug)}
               className="rounded-lg border border-brand-teal px-4 py-2.5 text-sm font-semibold text-brand-teal hover:bg-brand-teal-tint"
             >
-              Score my CV
+              {cta.secondary.label}
             </Link>
           </div>
         </div>
