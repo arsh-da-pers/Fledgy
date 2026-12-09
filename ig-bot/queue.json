@@ -367,6 +367,16 @@
       "images": [
         "https://fledgy.guide/ig/relatable_cv_final_01.jpg"
       ]
+    },
+    {
+      "id": "story-teaser-relatable-cv-final",
+      "type": "story",
+      "caption_file": "captions/story-teaser-relatable-cv-final.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-09",
+      "images": [
+        "https://fledgy.guide/ig/story_teaser_relatable_cv_final_01.jpg"
+      ]
     }
   ]
 }
