@@ -306,7 +306,10 @@
       "caption_file": "captions/journey-reel.txt",
       "created_by": "agent",
       "created_at": "2026-12-08",
-      "video_url": "https://fledgy.guide/ig/journey_reel.mp4"
+      "video_url": "https://fledgy.guide/ig/journey_reel.mp4",
+      "published": true,
+      "published_at": "2026-12-11T07:37:33+00:00",
+      "media_id": "17974444338198607"
     },
     {
       "id": "sop-rate-lines",
@@ -346,7 +349,10 @@
       "created_at": "2026-12-08",
       "images": [
         "https://fledgy.guide/ig/story_reveal_cv_bullet_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-11T07:37:41+00:00",
+      "media_id": "18108368255016999"
     },
     {
       "id": "story-teaser-sop-rate",
