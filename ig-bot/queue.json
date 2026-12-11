@@ -383,6 +383,22 @@
       "images": [
         "https://fledgy.guide/ig/story_teaser_relatable_cv_final_01.jpg"
       ]
+    },
+    {
+      "id": "switch-profile-ab",
+      "type": "carousel",
+      "caption_file": "captions/switch-profile-ab.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-11",
+      "images": [
+        "https://fledgy.guide/ig/switch_profile_ab_01.jpg",
+        "https://fledgy.guide/ig/switch_profile_ab_02.jpg",
+        "https://fledgy.guide/ig/switch_profile_ab_03.jpg",
+        "https://fledgy.guide/ig/switch_profile_ab_04.jpg",
+        "https://fledgy.guide/ig/switch_profile_ab_05.jpg",
+        "https://fledgy.guide/ig/switch_profile_ab_06.jpg",
+        "https://fledgy.guide/ig/switch_profile_ab_07.jpg"
+      ]
     }
   ]
 }
