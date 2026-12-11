@@ -399,6 +399,16 @@
         "https://fledgy.guide/ig/switch_profile_ab_06.jpg",
         "https://fledgy.guide/ig/switch_profile_ab_07.jpg"
       ]
+    },
+    {
+      "id": "story-teaser-switch-profile",
+      "type": "story",
+      "caption_file": "captions/story-teaser-switch-profile.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-11",
+      "images": [
+        "https://fledgy.guide/ig/story_teaser_switch_profile_01.jpg"
+      ]
     }
   ]
 }
