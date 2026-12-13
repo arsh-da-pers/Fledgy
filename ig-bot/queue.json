@@ -362,7 +362,10 @@
       "created_at": "2026-12-08",
       "images": [
         "https://fledgy.guide/ig/story_teaser_sop_rate_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-13T05:57:28+00:00",
+      "media_id": "17886959619651527"
     },
     {
       "id": "relatable-cv-final",
