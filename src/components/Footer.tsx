@@ -13,6 +13,7 @@ const footerLinks = [
   { href: "/sop-checker", label: "SOP checker" },
   { href: "/cv-maker-for-students", label: "CV maker for students" },
   { href: "/career-test", label: "Free career test" },
+  { href: "/cv-format", label: "CV format by country" },
 ];
 
 // Inline SVG rather than an icon package: this repo cannot add a dependency,
