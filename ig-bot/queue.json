@@ -378,7 +378,10 @@
       "created_at": "2026-12-09",
       "images": [
         "https://fledgy.guide/ig/relatable_cv_final_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-16T07:22:48+00:00",
+      "media_id": "18198763873406008"
     },
     {
       "id": "story-teaser-relatable-cv-final",
@@ -417,7 +420,10 @@
       "created_at": "2026-12-11",
       "images": [
         "https://fledgy.guide/ig/story_teaser_switch_profile_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-16T07:22:57+00:00",
+      "media_id": "18102468875441040"
     },
     {
       "id": "story-quiz-ps-opener",
