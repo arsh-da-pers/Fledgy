@@ -410,7 +410,10 @@
         "https://fledgy.guide/ig/switch_profile_ab_05.jpg",
         "https://fledgy.guide/ig/switch_profile_ab_06.jpg",
         "https://fledgy.guide/ig/switch_profile_ab_07.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-17T19:43:46+00:00",
+      "media_id": "17930291670245869"
     },
     {
       "id": "story-teaser-switch-profile",
@@ -433,7 +436,10 @@
       "created_at": "2026-12-13",
       "images": [
         "https://fledgy.guide/ig/story_quiz_ps_opener_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-17T19:43:55+00:00",
+      "media_id": "18141158290740955"
     }
   ]
 }
