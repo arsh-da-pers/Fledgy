@@ -465,6 +465,21 @@
         "https://fledgy.guide/ig/ucas_deadline_13jan_05.jpg",
         "https://fledgy.guide/ig/ucas_deadline_13jan_06.jpg"
       ]
+    },
+    {
+      "id": "autopsy-various-projects",
+      "type": "carousel",
+      "caption_file": "captions/autopsy-various-projects.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-20",
+      "images": [
+        "https://fledgy.guide/ig/autopsy_various_projects_01.jpg",
+        "https://fledgy.guide/ig/autopsy_various_projects_02.jpg",
+        "https://fledgy.guide/ig/autopsy_various_projects_03.jpg",
+        "https://fledgy.guide/ig/autopsy_various_projects_04.jpg",
+        "https://fledgy.guide/ig/autopsy_various_projects_05.jpg",
+        "https://fledgy.guide/ig/autopsy_various_projects_06.jpg"
+      ]
     }
   ]
 }
