@@ -25,6 +25,7 @@ STATE = os.path.join(HERE, "state.json")
 GRAPH = "https://graph.facebook.com"
 MIN_GAP_DAYS = 2  # ~3.5 posts/week (Arsh's 3-4/week target)
 STORY_GAP_HOURS = 40  # stories run on their own lane: at most ~4/week
+GRACE_HOURS = 12  # GitHub cron fires hours late/early; don't lose a whole day over it
 
 
 def load_env():
@@ -284,7 +285,7 @@ def due_in(state):
     if not last:
         return timedelta(0)
     prev = datetime.fromisoformat(last.replace("Z", "+00:00"))
-    nxt = prev + timedelta(days=MIN_GAP_DAYS)
+    nxt = prev + timedelta(days=MIN_GAP_DAYS) - timedelta(hours=GRACE_HOURS)
     return nxt - datetime.now(timezone.utc)
 
 
@@ -298,7 +299,7 @@ def story_lane(args, github_mode):
     left = 0.0
     if last:
         prev = datetime.fromisoformat(last.replace("Z", "+00:00"))
-        left = (prev + timedelta(hours=STORY_GAP_HOURS) - datetime.now(timezone.utc)).total_seconds() / 3600
+        left = (prev + timedelta(hours=STORY_GAP_HOURS - GRACE_HOURS) - datetime.now(timezone.utc)).total_seconds() / 3600
     if args.status:
         print("Stories: next %s, %s" % (item["id"] if item else "NONE queued",
               "due now" if left <= 0 else "due in %.0fh" % left))

@@ -21,7 +21,10 @@ type Lead = {
   firstSeen?: string;
 };
 
-const REFRESH_MS = 20000;
+// Every load reads ~3 KV commands per lead. A 20-second poll in a forgotten
+// tab burned the whole Upstash free tier (500k commands/month) in Dec 2026,
+// so: auto-refresh rarely, and never while the tab is hidden.
+const REFRESH_MS = 10 * 60 * 1000;
 
 // The only products that carry rewrites. Kept explicit rather than derived
 // so a new product cannot silently appear in an admin tool unreviewed.
@@ -103,8 +106,19 @@ export default function LeadsDashboard() {
   useEffect(() => {
     if (!key) return;
     load(key);
-    const id = setInterval(() => load(key), REFRESH_MS);
-    return () => clearInterval(id);
+    let last = Date.now();
+    const tick = () => {
+      if (document.visibilityState !== "visible") return;
+      if (Date.now() - last < REFRESH_MS) return;
+      last = Date.now();
+      load(key);
+    };
+    const id = setInterval(tick, 60 * 1000);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener("visibilitychange", tick);
+    };
   }, [key, load]);
 
   function submitKey(e: React.FormEvent) {
@@ -294,7 +308,7 @@ export default function LeadsDashboard() {
             </h1>
             <p className="mt-1 text-xs text-ink-faint">
               {updatedAt
-                ? `Live · updated ${updatedAt.toLocaleTimeString()}${
+                ? `Updated ${updatedAt.toLocaleTimeString()}${
                     loading ? " · refreshing…" : ""
                   }`
                 : "Loading…"}

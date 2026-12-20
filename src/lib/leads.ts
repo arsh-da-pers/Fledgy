@@ -143,8 +143,18 @@ export async function getAllLeads(): Promise<Lead[]> {
   }
 
   const sorted = Array.from(emails).sort();
+  // One MGET (a single KV command) for every first-seen stamp, instead of
+  // one GET per email. Falls back to per-email reads if MGET fails.
+  let seenAll: (string | null)[] | null = null;
+  if (sorted.length > 0) {
+    try {
+      seenAll = await kv.mget<(string | null)[]>(...sorted.map(seenKey));
+    } catch {
+      seenAll = null;
+    }
+  }
   const leads: Lead[] = [];
-  for (const email of sorted) {
+  for (const [i, email] of sorted.entries()) {
     let details: LeadDetails = {};
     try {
       const h = await kv.hgetall<Record<string, string>>(leadHash(email));
@@ -160,7 +170,9 @@ export async function getAllLeads(): Promise<Lead[]> {
     }
     let firstSeen: string | undefined;
     try {
-      firstSeen = (await kv.get<string>(seenKey(email))) || undefined;
+      firstSeen = seenAll
+        ? seenAll[i] || undefined
+        : (await kv.get<string>(seenKey(email))) || undefined;
     } catch {
       /* no first-seen stamp for this email yet */
     }
