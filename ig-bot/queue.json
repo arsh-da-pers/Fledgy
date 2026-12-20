@@ -500,6 +500,16 @@
       "images": [
         "https://fledgy.guide/ig/story_teaser_ucas_deadline_01.jpg"
       ]
+    },
+    {
+      "id": "story-teaser-autopsy-various",
+      "type": "story",
+      "caption_file": "captions/story-teaser-autopsy-various.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-20",
+      "images": [
+        "https://fledgy.guide/ig/story_teaser_autopsy_various_01.jpg"
+      ]
     }
   ]
 }
