@@ -449,7 +449,10 @@
       "created_at": "2026-12-20",
       "images": [
         "https://fledgy.guide/ig/story_reveal_ps_opener_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-20T19:19:27+00:00",
+      "media_id": "18142926844718645"
     },
     {
       "id": "ucas-deadline-13jan",
@@ -464,7 +467,10 @@
         "https://fledgy.guide/ig/ucas_deadline_13jan_04.jpg",
         "https://fledgy.guide/ig/ucas_deadline_13jan_05.jpg",
         "https://fledgy.guide/ig/ucas_deadline_13jan_06.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-20T19:19:09+00:00",
+      "media_id": "17951646432376488"
     },
     {
       "id": "autopsy-various-projects",
