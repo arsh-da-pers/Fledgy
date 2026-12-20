@@ -326,7 +326,10 @@
         "https://fledgy.guide/ig/sop_rate_lines_06.jpg",
         "https://fledgy.guide/ig/sop_rate_lines_07.jpg",
         "https://fledgy.guide/ig/sop_rate_lines_08.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-14T18:49:09+00:00",
+      "media_id": "18124678733048420"
     },
     {
       "id": "story-quiz-cv-bullet",
@@ -375,7 +378,10 @@
       "created_at": "2026-12-09",
       "images": [
         "https://fledgy.guide/ig/relatable_cv_final_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-16T07:22:48+00:00",
+      "media_id": "18198763873406008"
     },
     {
       "id": "story-teaser-relatable-cv-final",
@@ -385,7 +391,10 @@
       "created_at": "2026-12-09",
       "images": [
         "https://fledgy.guide/ig/story_teaser_relatable_cv_final_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-14T18:49:56+00:00",
+      "media_id": "18442092781197325"
     },
     {
       "id": "switch-profile-ab",
@@ -401,7 +410,10 @@
         "https://fledgy.guide/ig/switch_profile_ab_05.jpg",
         "https://fledgy.guide/ig/switch_profile_ab_06.jpg",
         "https://fledgy.guide/ig/switch_profile_ab_07.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-17T19:43:46+00:00",
+      "media_id": "17930291670245869"
     },
     {
       "id": "story-teaser-switch-profile",
@@ -411,7 +423,23 @@
       "created_at": "2026-12-11",
       "images": [
         "https://fledgy.guide/ig/story_teaser_switch_profile_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-16T07:22:57+00:00",
+      "media_id": "18102468875441040"
+    },
+    {
+      "id": "story-quiz-ps-opener",
+      "type": "story",
+      "caption_file": "captions/story-quiz-ps-opener.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-13",
+      "images": [
+        "https://fledgy.guide/ig/story_quiz_ps_opener_01.jpg"
+      ],
+      "published": true,
+      "published_at": "2026-12-17T19:43:55+00:00",
+      "media_id": "18141158290740955"
     }
   ]
 }

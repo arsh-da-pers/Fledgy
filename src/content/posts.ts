@@ -3,6 +3,76 @@ import type { Post } from "@/lib/blog";
 // Add new posts to the top of this array. Each post needs a unique `slug`.
 export const posts: Post[] = [
   {
+    slug: "careers-for-introverts",
+    title: "Careers for Introverts: How to Find Work That Actually Fits You",
+    description:
+      "Being an introvert isn't a career limitation to work around — it's a trait that fits some roles better than others. Here's how to find them.",
+    date: "2026-12-13",
+    excerpt:
+      "\"Careers for introverts\" usually gets answered with a list of jobs that hide you from people. The better question is which roles match how you actually work.",
+    tags: ["career", "introverts", "personality", "career direction"],
+    body: [
+      {
+        type: "p",
+        text: "Search \"careers for introverts\" and you'll get lists of jobs that supposedly keep you away from people — librarian, accountant, programmer. Some of that advice isn't wrong, but it treats introversion as a problem to avoid rather than a trait that fits certain kinds of work better than others. The more useful question isn't \"which jobs have the fewest people in them,\" it's \"which jobs match how I actually work best\" — and that depends on more than where you sit on the introvert–extrovert line.",
+      },
+      { type: "h2", text: "It's not about avoiding people" },
+      {
+        type: "p",
+        text: "Introversion is about where you get your energy from, not whether you can handle a conversation. Plenty of introverts are good in meetings, give solid presentations, and manage teams — they just need recovery time afterward, and they tend to do their best thinking alone or in small groups rather than in a room full of people talking at once. A job that's quiet on paper but full of constant interruptions, open-plan noise, and unstructured group brainstorming can drain an introvert just as fast as a sales floor. The format of the work matters more than the job title.",
+      },
+      { type: "h2", text: "What actually matters more than the label" },
+      {
+        type: "p",
+        text: "Before picking a field, it helps to separate out a few things that get lumped together under \"introvert\": how much uninterrupted focus time you need, how you prefer to communicate (written and async vs. live and verbal), how large the groups you work with are, and how much of the day is genuinely unstructured versus planned. Two people can both call themselves introverts and want very different jobs — one wants deep solo work with almost no meetings, the other is fine with regular one-on-ones but can't stand large group calls or constant Slack pings.",
+      },
+      { type: "h2", text: "Fields where this trait tends to work in your favor" },
+      {
+        type: "p",
+        text: "None of these are guaranteed fits — a bad team or a chaotic employer can make any of them exhausting — but they tend to reward depth, focus, and written communication over constant live interaction:",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Software engineering and data analysis** — long stretches of focused problem-solving, with collaboration that's often asynchronous (code review, written tickets, documentation).",
+          "**Research roles**, academic or applied — reading, analyzing, and writing dominate the day, and most interaction happens in planned discussions rather than constant live contact.",
+          "**Accounting, finance, and actuarial work** — detail-heavy, structured, and judged mostly on accuracy rather than how you perform in a room.",
+          "**UX research and technical writing** — both involve talking to people, but in focused, one-on-one, scheduled sessions rather than open group settings.",
+          "**Laboratory and scientific work, archives, and library and information science** — structured, individually-driven tasks with predictable, limited interaction.",
+          "**Software testing and quality assurance** — methodical, detail-focused work that rewards patience over constant visibility.",
+        ],
+      },
+      { type: "h2", text: "Jobs that look extroverted but can still fit" },
+      {
+        type: "p",
+        text: "Some roles that sound like they'd suit an extrovert actually work fine for many introverts, because the interaction is narrow and deep rather than broad and constant. One-on-one tutoring or teaching, therapy and counselling, specialist technical sales (where the value is deep product knowledge, not small talk), and customer success for complex products all involve real conversation — but it's usually one person or a small group at a time, often on a schedule you can prepare for, not a trading floor of nonstop live contact. If a role like this keeps coming up as interesting, don't rule it out just because it sounds people-heavy on the surface.",
+      },
+      { type: "h2", text: "Questions worth asking before you take a role" },
+      {
+        type: "p",
+        text: "Job titles don't tell you the actual texture of the day-to-day, so ask about the things that determine whether a role will drain you or suit you:",
+      },
+      {
+        type: "ul",
+        items: [
+          "How many hours a day are typically spent in meetings or calls, and how much of that is unscheduled?",
+          "Is communication mostly written and async (docs, tickets, email) or does the team expect fast, constant live replies?",
+          "Is the physical or virtual workspace open-plan and noisy, or is there real room for uninterrupted focus time?",
+          "Are most interactions one-on-one or small-group, or is the role built around large groups and constant visibility?",
+        ],
+      },
+      { type: "h2", text: "Don't choose by elimination" },
+      {
+        type: "p",
+        text: "The risk with \"careers for introverts\" lists is that they encourage picking a field by ruling things out — anything that sounds social gets crossed off, even if it would genuinely suit you. A better starting point is to map your actual personality, aptitude, and work style together, rather than filtering on one trait alone. Fledgy's free [career-direction test](/journey/start) does exactly that: a short quiz that looks at how you think and work, not just how social you are, and shows you specific directions worth exploring — which you can save and come back to before you commit to anything.",
+      },
+      {
+        type: "p",
+        text: "If you already have a few directions in mind and want a faster way in, the [career test landing page](/career-test) explains how it works before you start. Either way, the goal is the same: stop picking a career by what it isn't, and start picking one that actually fits how you work.",
+      },
+    ],
+  },
+  {
     slug: "how-to-write-a-resignation-letter",
     title: "How to Write a Resignation Letter (and Leave on Good Terms)",
     description:
