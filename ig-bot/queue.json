@@ -450,6 +450,21 @@
       "images": [
         "https://fledgy.guide/ig/story_reveal_ps_opener_01.jpg"
       ]
+    },
+    {
+      "id": "ucas-deadline-13jan",
+      "type": "carousel",
+      "caption_file": "captions/ucas-deadline-13jan.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-20",
+      "images": [
+        "https://fledgy.guide/ig/ucas_deadline_13jan_01.jpg",
+        "https://fledgy.guide/ig/ucas_deadline_13jan_02.jpg",
+        "https://fledgy.guide/ig/ucas_deadline_13jan_03.jpg",
+        "https://fledgy.guide/ig/ucas_deadline_13jan_04.jpg",
+        "https://fledgy.guide/ig/ucas_deadline_13jan_05.jpg",
+        "https://fledgy.guide/ig/ucas_deadline_13jan_06.jpg"
+      ]
     }
   ]
 }
