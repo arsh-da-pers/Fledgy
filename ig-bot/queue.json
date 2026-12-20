@@ -480,6 +480,16 @@
         "https://fledgy.guide/ig/autopsy_various_projects_05.jpg",
         "https://fledgy.guide/ig/autopsy_various_projects_06.jpg"
       ]
+    },
+    {
+      "id": "relatable-ps-characters",
+      "type": "image",
+      "caption_file": "captions/relatable-ps-characters.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-20",
+      "images": [
+        "https://fledgy.guide/ig/relatable_ps_characters_01.jpg"
+      ]
     }
   ]
 }
