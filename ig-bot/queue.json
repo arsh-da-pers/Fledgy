@@ -516,6 +516,22 @@
       "images": [
         "https://fledgy.guide/ig/story_teaser_autopsy_various_01.jpg"
       ]
+    },
+    {
+      "id": "country-rules-australia",
+      "type": "carousel",
+      "caption_file": "captions/country-rules-australia.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-21",
+      "images": [
+        "https://fledgy.guide/ig/country_rules_australia_01.jpg",
+        "https://fledgy.guide/ig/country_rules_australia_02.jpg",
+        "https://fledgy.guide/ig/country_rules_australia_03.jpg",
+        "https://fledgy.guide/ig/country_rules_australia_04.jpg",
+        "https://fledgy.guide/ig/country_rules_australia_05.jpg",
+        "https://fledgy.guide/ig/country_rules_australia_06.jpg",
+        "https://fledgy.guide/ig/country_rules_australia_07.jpg"
+      ]
     }
   ]
 }
