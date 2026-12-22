@@ -485,7 +485,10 @@
         "https://fledgy.guide/ig/autopsy_various_projects_04.jpg",
         "https://fledgy.guide/ig/autopsy_various_projects_05.jpg",
         "https://fledgy.guide/ig/autopsy_various_projects_06.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-22T20:50:41+00:00",
+      "media_id": "18136363346497718"
     },
     {
       "id": "relatable-ps-characters",
@@ -505,7 +508,10 @@
       "created_at": "2026-12-20",
       "images": [
         "https://fledgy.guide/ig/story_teaser_ucas_deadline_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-22T20:50:58+00:00",
+      "media_id": "18124671257061372"
     },
     {
       "id": "story-teaser-autopsy-various",
