@@ -573,6 +573,16 @@
       "images": [
         "https://fledgy.guide/ig/story_teaser_cover_letter_01.jpg"
       ]
+    },
+    {
+      "id": "story-quiz-interview-question",
+      "type": "story",
+      "caption_file": "captions/story-quiz-interview-question.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-23",
+      "images": [
+        "https://fledgy.guide/ig/story_quiz_interview_question_01.jpg"
+      ]
     }
   ]
 }
