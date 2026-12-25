@@ -599,6 +599,22 @@
       "images": [
         "https://fledgy.guide/ig/story_reveal_interview_question_01.jpg"
       ]
+    },
+    {
+      "id": "rate-career-goal",
+      "type": "carousel",
+      "caption_file": "captions/rate-career-goal.txt",
+      "created_by": "agent",
+      "created_at": "2026-12-25",
+      "images": [
+        "https://fledgy.guide/ig/rate_career_goal_01.jpg",
+        "https://fledgy.guide/ig/rate_career_goal_02.jpg",
+        "https://fledgy.guide/ig/rate_career_goal_03.jpg",
+        "https://fledgy.guide/ig/rate_career_goal_04.jpg",
+        "https://fledgy.guide/ig/rate_career_goal_05.jpg",
+        "https://fledgy.guide/ig/rate_career_goal_06.jpg",
+        "https://fledgy.guide/ig/rate_career_goal_07.jpg"
+      ]
     }
   ]
 }
