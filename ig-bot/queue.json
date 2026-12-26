@@ -543,7 +543,10 @@
         "https://fledgy.guide/ig/country_rules_australia_05.jpg",
         "https://fledgy.guide/ig/country_rules_australia_06.jpg",
         "https://fledgy.guide/ig/country_rules_australia_07.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-26T19:24:57+00:00",
+      "media_id": "18120705632023760"
     },
     {
       "id": "story-teaser-country-australia",
@@ -553,7 +556,10 @@
       "created_at": "2026-12-21",
       "images": [
         "https://fledgy.guide/ig/story_teaser_country_australia_01.jpg"
-      ]
+      ],
+      "published": true,
+      "published_at": "2026-12-26T19:25:15+00:00",
+      "media_id": "18120107219113919"
     },
     {
       "id": "cover-letter-opener-ab",
