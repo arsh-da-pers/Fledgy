@@ -74,6 +74,71 @@ export const posts: Post[] = [
     ],
   },
   {
+    slug: "how-to-write-a-cv-personal-profile",
+    title: "How to Write a CV Personal Profile That Actually Gets Read",
+    description:
+      "How to write a CV personal profile (or professional summary) that makes recruiters keep reading — with a structure, examples, and the mistakes that waste it.",
+    date: "2026-12-27",
+    excerpt:
+      "Your CV's personal profile is the first thing a recruiter reads and the part most people write worst. Here's how to use those three lines properly.",
+    tags: ["cv", "job seekers", "career growth"],
+    body: [
+      {
+        type: "p",
+        text: "At the top of almost every CV sits a short block of text — a personal profile, professional summary, or career summary — and most of them say nothing. \"Hardworking and motivated professional seeking a challenging role\" could describe anyone, which means it tells a recruiter nothing about why they should keep reading. Done well, those two or three lines are the fastest way to frame everything below them. Done badly, they're a few seconds of a recruiter's attention wasted before they've even reached your experience.",
+      },
+      { type: "h2", text: "What a personal profile is actually for" },
+      {
+        type: "p",
+        text: "A recruiter decides whether to keep reading your CV within seconds. Your profile's job is to answer three questions fast: who you are professionally, what you're good at, and what you're looking for. It's not a summary of your whole career — it's a pitch, written for the specific role in front of you, not a general-purpose paragraph you paste onto every application.",
+      },
+      { type: "h2", text: "A structure that works" },
+      {
+        type: "ul",
+        items: [
+          "**Line 1 — who you are.** Your role or field plus years of experience, if that's a strength: \"Marketing coordinator with three years' experience in B2B SaaS.\"",
+          "**Line 2 — what you're good at, with proof.** One or two concrete strengths backed by a result or scale, not an adjective: \"Led campaigns that grew qualified leads 40% year on year,\" not \"excellent communication skills.\"",
+          "**Line 3 — what you want next.** The kind of role or impact you're aiming for, matched to the job you're applying to, not a vague ambition.",
+        ],
+      },
+      { type: "h2", text: "Cut the words that are doing no work" },
+      {
+        type: "p",
+        text: "\"Hardworking,\" \"motivated,\" \"team player,\" \"detail-oriented,\" \"passionate,\" \"dynamic\" — every recruiter has read these hundreds of times, and none of them are checkable. A recruiter can't verify that you're hardworking from a sentence; they can see it from a result. If a word in your profile could describe literally any candidate for any job, replace it with something specific to you or delete it.",
+      },
+      { type: "h2", text: "Tailor it, don't template it" },
+      {
+        type: "p",
+        text: "The single biggest upgrade most people can make is writing a different profile for each role instead of reusing one. You don't need to rewrite it from scratch each time — keep the facts about yourself constant and change which strengths and goals you lead with, so the opening lines mirror the language and priorities in the job description. A generic profile reads like a generic application, and recruiters can tell.",
+      },
+      { type: "h2", text: "A quick before-and-after" },
+      {
+        type: "quote",
+        text: "Before: \"Hardworking and enthusiastic graduate seeking an opportunity to develop my skills in a dynamic company.\" After: \"Economics graduate with a first-class degree and two data-analysis internships, looking to apply strong Excel and SQL skills in an entry-level analyst role.\"",
+      },
+      {
+        type: "p",
+        text: "The second version is longer only because it's specific — every word is doing something, and a recruiter finishes it knowing exactly who you are and what role you want.",
+      },
+      { type: "h2", text: "Where it goes wrong" },
+      {
+        type: "ul",
+        items: [
+          "Writing it last, as an afterthought, instead of as the sharpest summary of the CV below it.",
+          "Padding it to fill space instead of keeping it to two or three tight lines.",
+          "Describing what you want from an employer instead of what you offer one.",
+          "Repeating, word for word, what your first job title already tells the reader.",
+          "Using the exact same profile on every application regardless of the role.",
+        ],
+      },
+      { type: "h2", text: "Check it before you send it" },
+      {
+        type: "p",
+        text: "A strong profile only helps if the rest of the CV backs it up — and it's easy to miss how generic your own writing sounds when you've read it ten times. Fledgy's [free CV scorer](/cv) rates your CV out of 100, flags filler phrases like these, and shows exactly what to tighten. If you're starting from nothing, [Fledgy's CV builder](/cv-builder) will help you write a first draft, profile included.",
+      },
+    ],
+  },
+  {
     slug: "how-long-should-a-cv-be",
     title: "How Long Should a CV Be? One Page vs Two (and When Longer Is Fine)",
     description:
