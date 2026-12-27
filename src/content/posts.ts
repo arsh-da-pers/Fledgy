@@ -3,6 +3,132 @@ import type { Post } from "@/lib/blog";
 // Add new posts to the top of this array. Each post needs a unique `slug`.
 export const posts: Post[] = [
   {
+    slug: "how-to-write-a-cv-personal-profile",
+    title: "How to Write a CV Personal Profile That Actually Gets Read",
+    description:
+      "How to write a CV personal profile (or professional summary) that makes recruiters keep reading — with a structure, examples, and the mistakes that waste it.",
+    date: "2026-12-27",
+    excerpt:
+      "Your CV's personal profile is the first thing a recruiter reads and the part most people write worst. Here's how to use those three lines properly.",
+    tags: ["cv", "job seekers", "career growth"],
+    body: [
+      {
+        type: "p",
+        text: "At the top of almost every CV sits a short block of text — a personal profile, professional summary, or career summary — and most of them say nothing. \"Hardworking and motivated professional seeking a challenging role\" could describe anyone, which means it tells a recruiter nothing about why they should keep reading. Done well, those two or three lines are the fastest way to frame everything below them. Done badly, they're a few seconds of a recruiter's attention wasted before they've even reached your experience.",
+      },
+      { type: "h2", text: "What a personal profile is actually for" },
+      {
+        type: "p",
+        text: "A recruiter decides whether to keep reading your CV within seconds. Your profile's job is to answer three questions fast: who you are professionally, what you're good at, and what you're looking for. It's not a summary of your whole career — it's a pitch, written for the specific role in front of you, not a general-purpose paragraph you paste onto every application.",
+      },
+      { type: "h2", text: "A structure that works" },
+      {
+        type: "ul",
+        items: [
+          "**Line 1 — who you are.** Your role or field plus years of experience, if that's a strength: \"Marketing coordinator with three years' experience in B2B SaaS.\"",
+          "**Line 2 — what you're good at, with proof.** One or two concrete strengths backed by a result or scale, not an adjective: \"Led campaigns that grew qualified leads 40% year on year,\" not \"excellent communication skills.\"",
+          "**Line 3 — what you want next.** The kind of role or impact you're aiming for, matched to the job you're applying to, not a vague ambition.",
+        ],
+      },
+      { type: "h2", text: "Cut the words that are doing no work" },
+      {
+        type: "p",
+        text: "\"Hardworking,\" \"motivated,\" \"team player,\" \"detail-oriented,\" \"passionate,\" \"dynamic\" — every recruiter has read these hundreds of times, and none of them are checkable. A recruiter can't verify that you're hardworking from a sentence; they can see it from a result. If a word in your profile could describe literally any candidate for any job, replace it with something specific to you or delete it.",
+      },
+      { type: "h2", text: "Tailor it, don't template it" },
+      {
+        type: "p",
+        text: "The single biggest upgrade most people can make is writing a different profile for each role instead of reusing one. You don't need to rewrite it from scratch each time — keep the facts about yourself constant and change which strengths and goals you lead with, so the opening lines mirror the language and priorities in the job description. A generic profile reads like a generic application, and recruiters can tell.",
+      },
+      { type: "h2", text: "A quick before-and-after" },
+      {
+        type: "quote",
+        text: "Before: \"Hardworking and enthusiastic graduate seeking an opportunity to develop my skills in a dynamic company.\" After: \"Economics graduate with a first-class degree and two data-analysis internships, looking to apply strong Excel and SQL skills in an entry-level analyst role.\"",
+      },
+      {
+        type: "p",
+        text: "The second version is longer only because it's specific — every word is doing something, and a recruiter finishes it knowing exactly who you are and what role you want.",
+      },
+      { type: "h2", text: "Where it goes wrong" },
+      {
+        type: "ul",
+        items: [
+          "Writing it last, as an afterthought, instead of as the sharpest summary of the CV below it.",
+          "Padding it to fill space instead of keeping it to two or three tight lines.",
+          "Describing what you want from an employer instead of what you offer one.",
+          "Repeating, word for word, what your first job title already tells the reader.",
+          "Using the exact same profile on every application regardless of the role.",
+        ],
+      },
+      { type: "h2", text: "Check it before you send it" },
+      {
+        type: "p",
+        text: "A strong profile only helps if the rest of the CV backs it up — and it's easy to miss how generic your own writing sounds when you've read it ten times. Fledgy's [free CV scorer](/cv) rates your CV out of 100, flags filler phrases like these, and shows exactly what to tighten. If you're starting from nothing, [Fledgy's CV builder](/cv-builder) will help you write a first draft, profile included.",
+      },
+    ],
+  },
+  {
+    slug: "how-long-should-a-cv-be",
+    title: "How Long Should a CV Be? One Page vs Two (and When Longer Is Fine)",
+    description:
+      "One page or two? Here's how to decide your CV's length based on experience, country and role — and why length is a symptom, not the real problem.",
+    date: "2026-12-20",
+    excerpt:
+      "\"One page or two?\" is the wrong first question. Here's how to actually decide your CV's length — and why most CVs are too long for the wrong reason.",
+    tags: ["cv", "job seekers", "career growth"],
+    body: [
+      {
+        type: "p",
+        text: "\"How long should my CV be?\" is one of the most-searched CV questions, and most answers give you a flat rule — one page, always — without saying why, or when that rule stops applying. Length isn't really the problem you're solving. A CV that's too long is almost always a CV that's trying to tell your whole story instead of making the case for one job. Fix that, and the right length tends to follow.",
+      },
+      { type: "h2", text: "The short answer" },
+      {
+        type: "p",
+        text: "If you have under five years of experience, one page. If you have five or more, one to two pages is normal, and two is fine once you have enough relevant achievements to fill it without padding. Academic CVs, and senior or executive CVs with a long track record, can run longer — but almost nobody in a standard job search needs three pages.",
+      },
+      { type: "h2", text: "Why recruiters actually care about length" },
+      {
+        type: "p",
+        text: "It's not that a second page is a dealbreaker. It's that length is usually a symptom of a CV that hasn't been edited for the reader. Recruiters skim a CV in seconds before deciding whether to read it properly. A long CV forces them to dig for the parts that matter to this specific role, and most won't bother — they'll just move to the next candidate whose CV made the case faster.",
+      },
+      { type: "h2", text: "What actually drives the right length" },
+      {
+        type: "ul",
+        items: [
+          "**Years of relevant experience** — more roles worth describing in depth means more space, but only if each one is still relevant to the job you want.",
+          "**Country norms** — US and Canadian résumés stay close to one page at every level; UK, European, and Gulf CVs commonly run to two.",
+          "**Seniority** — a director or executive CV with a long leadership track record can justify two pages where a mid-level CV for the same industry shouldn't.",
+          "**How targeted it is** — a CV tailored to one role is naturally shorter than one trying to cover every job you've ever held.",
+        ],
+      },
+      { type: "h2", text: "When one page is genuinely wrong for you" },
+      {
+        type: "p",
+        text: "Cramming fifteen years of relevant, varied experience onto one page usually backfires — the font shrinks, the margins disappear, and the achievements that should stand out get buried in dense paragraphs. If you're forcing content out just to hit one page, and that content is directly relevant to the role, let it run to a clean two pages instead. A well-formatted two-page CV reads better than a cluttered one-page one.",
+      },
+      { type: "h2", text: "What to cut before you add a page" },
+      {
+        type: "p",
+        text: "Before deciding you need more space, check whether you actually need more space or just need to cut better. Common culprits: an objective statement that says nothing a recruiter couldn't guess, jobs from over 10-15 years ago with little bearing on the role, every responsibility you ever had instead of your best results, and roles unrelated to where you're applying now. Cutting these usually solves the length problem without losing anything that was helping you.",
+      },
+      { type: "h2", text: "A quick gut check" },
+      {
+        type: "ul",
+        items: [
+          "Does every bullet point support the specific job you're applying for? If not, cut or shorten it.",
+          "Could a recruiter find your three strongest achievements in the first ten seconds of reading?",
+          "Is there a role or section only there because it felt wrong to delete it?",
+          "Would a second page add real evidence, or just more detail on things you already covered?",
+        ],
+      },
+      { type: "h2", text: "Get the length right for your situation" },
+      {
+        type: "p",
+        text: "The fastest way to know if your CV is the right length is to get it checked against what recruiters in your target country and level actually expect. Fledgy's [free CV scorer](/cv) rates your CV out of 100, flags where it's running long for the wrong reasons, and shows exactly what to cut or expand — so you're not guessing between one page and two.",
+      },
+    ],
+  },
+  {
     slug: "careers-for-introverts",
     title: "Careers for Introverts: How to Find Work That Actually Fits You",
     description:
